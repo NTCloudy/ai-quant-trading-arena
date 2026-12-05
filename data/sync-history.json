@@ -1,5 +1,45 @@
 [
   {
+    "syncedAt": "2026-12-05T02:57:41.504Z",
+    "marketDate": "2026-12-04",
+    "trigger": "schedule",
+    "runNumber": 61,
+    "spyClose": 728.08,
+    "btcClose": 43727.99,
+    "nvdaClose": 138.81,
+    "benchmark1MReturnPct": -5.05,
+    "leader1M": {
+      "id": "titan-multifactor",
+      "nameZh": "Titan 多因子風控型 AI",
+      "returnPct": -1.79,
+      "equity": 98211.18
+    },
+    "traders1M": {
+      "alpha-momentum": {
+        "returnPct": -1.92,
+        "equity": 98082.9,
+        "openPositions": [
+          "TSLA"
+        ]
+      },
+      "sigma-reversion": {
+        "returnPct": -4.3,
+        "equity": 95700.09,
+        "openPositions": [
+          "AAPL",
+          "AMZN"
+        ]
+      },
+      "titan-multifactor": {
+        "returnPct": -1.79,
+        "equity": 98211.18,
+        "openPositions": [
+          "TSLA"
+        ]
+      }
+    }
+  },
+  {
     "syncedAt": "2026-11-28T03:23:47.432Z",
     "marketDate": "2026-11-27",
     "trigger": "schedule",

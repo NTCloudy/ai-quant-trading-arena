@@ -1,54 +1,18 @@
 {
   "source": "Yahoo Finance Real-Time & Historical OHLCV Feed",
-  "fetchedAt": "2026-11-28T03:23:47.432Z",
+  "fetchedAt": "2026-12-05T02:57:41.504Z",
   "assetsCount": 28,
   "symbols": {
     "NVDA": {
       "symbol": "NVDA",
       "currency": "USD",
       "exchangeName": "NMS",
-      "regularMarketPrice": 150.49,
-      "previousClose": 135.34,
-      "barsCount": 500,
-      "firstDate": "2024-11-29",
-      "lastDate": "2026-11-27",
+      "regularMarketPrice": 138.81,
+      "previousClose": 145.14,
+      "barsCount": 501,
+      "firstDate": "2024-12-05",
+      "lastDate": "2026-12-04",
       "bars": [
-        {
-          "date": "2024-11-29",
-          "timestamp": 1732890600,
-          "open": 136.78,
-          "high": 139.35,
-          "low": 136.05,
-          "close": 138.25,
-          "volume": 141863200
-        },
-        {
-          "date": "2024-12-02",
-          "timestamp": 1733149800,
-          "open": 138.83,
-          "high": 140.45,
-          "low": 137.82,
-          "close": 138.63,
-          "volume": 171682800
-        },
-        {
-          "date": "2024-12-03",
-          "timestamp": 1733236200,
-          "open": 138.26,
-          "high": 140.54,
-          "low": 137.95,
-          "close": 140.26,
-          "volume": 164414000
-        },
-        {
-          "date": "2024-12-04",
-          "timestamp": 1733322600,
-          "open": 142,
-          "high": 145.79,
-          "low": 140.29,
-          "close": 145.14,
-          "volume": 231224300
-        },
         {
           "date": "2024-12-05",
           "timestamp": 1733409000,
@@ -4512,6 +4476,51 @@
           "low": 145.39,
           "close": 150.49,
           "volume": 185759600
+        },
+        {
+          "date": "2026-11-30",
+          "timestamp": 1796049000,
+          "open": 147.32,
+          "high": 153.47,
+          "low": 146.88,
+          "close": 152.55,
+          "volume": 282858200
+        },
+        {
+          "date": "2026-12-01",
+          "timestamp": 1796135400,
+          "open": 157.04,
+          "high": 159.98,
+          "low": 155.57,
+          "close": 156.67,
+          "volume": 233019800
+        },
+        {
+          "date": "2026-12-02",
+          "timestamp": 1796221800,
+          "open": 153.1,
+          "high": 153.43,
+          "low": 149.22,
+          "close": 151.72,
+          "volume": 206435700
+        },
+        {
+          "date": "2026-12-03",
+          "timestamp": 1796308200,
+          "open": 146.17,
+          "high": 152.33,
+          "low": 146.1,
+          "close": 150.57,
+          "volume": 265504100
+        },
+        {
+          "date": "2026-12-04",
+          "timestamp": 1796394600,
+          "open": 140.05,
+          "high": 141.18,
+          "low": 136.51,
+          "close": 138.81,
+          "volume": 341870600
         }
       ]
     },
@@ -4519,48 +4528,12 @@
       "symbol": "AMD",
       "currency": "USD",
       "exchangeName": "NMS",
-      "regularMarketPrice": 424.54,
-      "previousClose": 136.24,
-      "barsCount": 500,
-      "firstDate": "2024-11-29",
-      "lastDate": "2026-11-27",
+      "regularMarketPrice": 451.14,
+      "previousClose": 143.99,
+      "barsCount": 501,
+      "firstDate": "2024-12-05",
+      "lastDate": "2026-12-04",
       "bars": [
-        {
-          "date": "2024-11-29",
-          "timestamp": 1732890600,
-          "open": 136.24,
-          "high": 138.59,
-          "low": 135.78,
-          "close": 137.18,
-          "volume": 16085700
-        },
-        {
-          "date": "2024-12-02",
-          "timestamp": 1733149800,
-          "open": 137.92,
-          "high": 142.82,
-          "low": 137.8,
-          "close": 142.06,
-          "volume": 33102400
-        },
-        {
-          "date": "2024-12-03",
-          "timestamp": 1733236200,
-          "open": 142.58,
-          "high": 143.45,
-          "low": 141.08,
-          "close": 141.98,
-          "volume": 22665300
-        },
-        {
-          "date": "2024-12-04",
-          "timestamp": 1733322600,
-          "open": 142.96,
-          "high": 144.12,
-          "low": 141.18,
-          "close": 143.99,
-          "volume": 25942700
-        },
         {
           "date": "2024-12-05",
           "timestamp": 1733409000,
@@ -9024,6 +8997,51 @@
           "low": 398.59,
           "close": 424.54,
           "volume": 22329200
+        },
+        {
+          "date": "2026-11-30",
+          "timestamp": 1796049000,
+          "open": 434.29,
+          "high": 437.32,
+          "low": 426.47,
+          "close": 427.78,
+          "volume": 28664100
+        },
+        {
+          "date": "2026-12-01",
+          "timestamp": 1796135400,
+          "open": 438.97,
+          "high": 467.66,
+          "low": 434.68,
+          "close": 463.7,
+          "volume": 29855700
+        },
+        {
+          "date": "2026-12-02",
+          "timestamp": 1796221800,
+          "open": 453.95,
+          "high": 469.64,
+          "low": 452.08,
+          "close": 457.75,
+          "volume": 23123900
+        },
+        {
+          "date": "2026-12-03",
+          "timestamp": 1796308200,
+          "open": 465.13,
+          "high": 492.77,
+          "low": 464.72,
+          "close": 490.43,
+          "volume": 28221400
+        },
+        {
+          "date": "2026-12-04",
+          "timestamp": 1796394600,
+          "open": 465.19,
+          "high": 466,
+          "low": 441.35,
+          "close": 451.14,
+          "volume": 34571500
         }
       ]
     },
@@ -9031,48 +9049,12 @@
       "symbol": "MU",
       "currency": "USD",
       "exchangeName": "NMS",
-      "regularMarketPrice": 646.95,
-      "previousClose": 98.2,
-      "barsCount": 500,
-      "firstDate": "2024-11-29",
-      "lastDate": "2026-11-27",
+      "regularMarketPrice": 727.08,
+      "previousClose": 103.2,
+      "barsCount": 501,
+      "firstDate": "2024-12-05",
+      "lastDate": "2026-12-04",
       "bars": [
-        {
-          "date": "2024-11-29",
-          "timestamp": 1732890600,
-          "open": 97.24,
-          "high": 98.2,
-          "low": 96.1,
-          "close": 97.95,
-          "volume": 13729400
-        },
-        {
-          "date": "2024-12-02",
-          "timestamp": 1733149800,
-          "open": 97.6,
-          "high": 100.09,
-          "low": 97.53,
-          "close": 98.55,
-          "volume": 16525600
-        },
-        {
-          "date": "2024-12-03",
-          "timestamp": 1733236200,
-          "open": 101.12,
-          "high": 103.68,
-          "low": 99.63,
-          "close": 99.84,
-          "volume": 23479700
-        },
-        {
-          "date": "2024-12-04",
-          "timestamp": 1733322600,
-          "open": 100.77,
-          "high": 103.41,
-          "low": 99.8,
-          "close": 103.2,
-          "volume": 16306200
-        },
         {
           "date": "2024-12-05",
           "timestamp": 1733409000,
@@ -13536,6 +13518,51 @@
           "low": 607.27,
           "close": 646.95,
           "volume": 26904900
+        },
+        {
+          "date": "2026-11-30",
+          "timestamp": 1796049000,
+          "open": 674.75,
+          "high": 703.5,
+          "low": 669.84,
+          "close": 690.46,
+          "volume": 41741800
+        },
+        {
+          "date": "2026-12-01",
+          "timestamp": 1796135400,
+          "open": 707.58,
+          "high": 738.3,
+          "low": 686.64,
+          "close": 731.58,
+          "volume": 37034600
+        },
+        {
+          "date": "2026-12-02",
+          "timestamp": 1796221800,
+          "open": 713.55,
+          "high": 759.72,
+          "low": 712.93,
+          "close": 719.51,
+          "volume": 32932700
+        },
+        {
+          "date": "2026-12-03",
+          "timestamp": 1796308200,
+          "open": 738.47,
+          "high": 774.8,
+          "low": 736.01,
+          "close": 761.1,
+          "volume": 34951600
+        },
+        {
+          "date": "2026-12-04",
+          "timestamp": 1796394600,
+          "open": 719.5,
+          "high": 743.43,
+          "low": 705.61,
+          "close": 727.08,
+          "volume": 36169900
         }
       ]
     },
@@ -13543,48 +13570,12 @@
       "symbol": "TSLA",
       "currency": "USD",
       "exchangeName": "NMS",
-      "regularMarketPrice": 400,
-      "previousClose": 332.89,
-      "barsCount": 500,
-      "firstDate": "2024-11-29",
-      "lastDate": "2026-11-27",
+      "regularMarketPrice": 410.65,
+      "previousClose": 357.93,
+      "barsCount": 501,
+      "firstDate": "2024-12-05",
+      "lastDate": "2026-12-04",
       "bars": [
-        {
-          "date": "2024-11-29",
-          "timestamp": 1732890600,
-          "open": 336.08,
-          "high": 345.45,
-          "low": 334.65,
-          "close": 345.16,
-          "volume": 37167600
-        },
-        {
-          "date": "2024-12-02",
-          "timestamp": 1733149800,
-          "open": 352.38,
-          "high": 360,
-          "low": 351.15,
-          "close": 357.09,
-          "volume": 77986500
-        },
-        {
-          "date": "2024-12-03",
-          "timestamp": 1733236200,
-          "open": 351.8,
-          "high": 355.69,
-          "low": 348.2,
-          "close": 351.42,
-          "volume": 58267200
-        },
-        {
-          "date": "2024-12-04",
-          "timestamp": 1733322600,
-          "open": 353,
-          "high": 358.1,
-          "low": 348.6,
-          "close": 357.93,
-          "volume": 50810900
-        },
         {
           "date": "2024-12-05",
           "timestamp": 1733409000,
@@ -18048,6 +18039,51 @@
           "low": 384.66,
           "close": 400,
           "volume": 26634600
+        },
+        {
+          "date": "2026-11-30",
+          "timestamp": 1796049000,
+          "open": 415.02,
+          "high": 417,
+          "low": 404.11,
+          "close": 413.73,
+          "volume": 46547300
+        },
+        {
+          "date": "2026-12-01",
+          "timestamp": 1796135400,
+          "open": 417.75,
+          "high": 425.66,
+          "low": 413.13,
+          "close": 424.46,
+          "volume": 35038900
+        },
+        {
+          "date": "2026-12-02",
+          "timestamp": 1796221800,
+          "open": 419.93,
+          "high": 427.86,
+          "low": 415.43,
+          "close": 424.59,
+          "volume": 26108400
+        },
+        {
+          "date": "2026-12-03",
+          "timestamp": 1796308200,
+          "open": 420.07,
+          "high": 430.5,
+          "low": 418.08,
+          "close": 424.76,
+          "volume": 25044400
+        },
+        {
+          "date": "2026-12-04",
+          "timestamp": 1796394600,
+          "open": 420.31,
+          "high": 424.57,
+          "low": 408.35,
+          "close": 410.65,
+          "volume": 31163200
         }
       ]
     },
@@ -18055,48 +18091,12 @@
       "symbol": "AAPL",
       "currency": "USD",
       "exchangeName": "NMS",
-      "regularMarketPrice": 358.54,
-      "previousClose": 234.93,
-      "barsCount": 500,
-      "firstDate": "2024-11-29",
-      "lastDate": "2026-11-27",
+      "regularMarketPrice": 345.87,
+      "previousClose": 243.01,
+      "barsCount": 501,
+      "firstDate": "2024-12-05",
+      "lastDate": "2026-12-04",
       "bars": [
-        {
-          "date": "2024-11-29",
-          "timestamp": 1732890600,
-          "open": 234.81,
-          "high": 237.81,
-          "low": 233.97,
-          "close": 237.33,
-          "volume": 28481400
-        },
-        {
-          "date": "2024-12-02",
-          "timestamp": 1733149800,
-          "open": 237.27,
-          "high": 240.79,
-          "low": 237.16,
-          "close": 239.59,
-          "volume": 48137100
-        },
-        {
-          "date": "2024-12-03",
-          "timestamp": 1733236200,
-          "open": 239.81,
-          "high": 242.76,
-          "low": 238.9,
-          "close": 242.65,
-          "volume": 38861000
-        },
-        {
-          "date": "2024-12-04",
-          "timestamp": 1733322600,
-          "open": 242.87,
-          "high": 244.11,
-          "low": 241.25,
-          "close": 243.01,
-          "volume": 44383900
-        },
         {
           "date": "2024-12-05",
           "timestamp": 1733409000,
@@ -22560,6 +22560,51 @@
           "low": 355.64,
           "close": 358.54,
           "volume": 22683900
+        },
+        {
+          "date": "2026-11-30",
+          "timestamp": 1796049000,
+          "open": 359.05,
+          "high": 359.44,
+          "low": 352.11,
+          "close": 354,
+          "volume": 62214900
+        },
+        {
+          "date": "2026-12-01",
+          "timestamp": 1796135400,
+          "open": 350.99,
+          "high": 351.72,
+          "low": 348.45,
+          "close": 351.19,
+          "volume": 38480700
+        },
+        {
+          "date": "2026-12-02",
+          "timestamp": 1796221800,
+          "open": 352.07,
+          "high": 352.31,
+          "low": 349.46,
+          "close": 350.95,
+          "volume": 30797300
+        },
+        {
+          "date": "2026-12-03",
+          "timestamp": 1796308200,
+          "open": 349.49,
+          "high": 349.49,
+          "low": 343.72,
+          "close": 346.85,
+          "volume": 33543900
+        },
+        {
+          "date": "2026-12-04",
+          "timestamp": 1796394600,
+          "open": 349.76,
+          "high": 350.92,
+          "low": 344.27,
+          "close": 345.87,
+          "volume": 34364000
         }
       ]
     },
@@ -22567,48 +22612,12 @@
       "symbol": "MSFT",
       "currency": "USD",
       "exchangeName": "NMS",
-      "regularMarketPrice": 492.85,
-      "previousClose": 422.99,
-      "barsCount": 500,
-      "firstDate": "2024-11-29",
-      "lastDate": "2026-11-27",
+      "regularMarketPrice": 450,
+      "previousClose": 437.42,
+      "barsCount": 501,
+      "firstDate": "2024-12-05",
+      "lastDate": "2026-12-04",
       "bars": [
-        {
-          "date": "2024-11-29",
-          "timestamp": 1732890600,
-          "open": 420.09,
-          "high": 424.88,
-          "low": 417.8,
-          "close": 423.46,
-          "volume": 16271900
-        },
-        {
-          "date": "2024-12-02",
-          "timestamp": 1733149800,
-          "open": 421.57,
-          "high": 433,
-          "low": 421.31,
-          "close": 430.98,
-          "volume": 20207200
-        },
-        {
-          "date": "2024-12-03",
-          "timestamp": 1733236200,
-          "open": 429.84,
-          "high": 432.47,
-          "low": 427.74,
-          "close": 431.2,
-          "volume": 18302000
-        },
-        {
-          "date": "2024-12-04",
-          "timestamp": 1733322600,
-          "open": 433.03,
-          "high": 439.67,
-          "low": 432.63,
-          "close": 437.42,
-          "volume": 26009400
-        },
         {
           "date": "2024-12-05",
           "timestamp": 1733409000,
@@ -27072,6 +27081,51 @@
           "low": 488.83,
           "close": 492.85,
           "volume": 12489400
+        },
+        {
+          "date": "2026-11-30",
+          "timestamp": 1796049000,
+          "open": 494,
+          "high": 495.9,
+          "low": 485.79,
+          "close": 487.2,
+          "volume": 40284300
+        },
+        {
+          "date": "2026-12-01",
+          "timestamp": 1796135400,
+          "open": 484.3,
+          "high": 484.8,
+          "low": 471.96,
+          "close": 475.46,
+          "volume": 34237000
+        },
+        {
+          "date": "2026-12-02",
+          "timestamp": 1796221800,
+          "open": 475.95,
+          "high": 478.22,
+          "low": 468.07,
+          "close": 476.54,
+          "volume": 22974200
+        },
+        {
+          "date": "2026-12-03",
+          "timestamp": 1796308200,
+          "open": 470.31,
+          "high": 470.31,
+          "low": 465.51,
+          "close": 467.11,
+          "volume": 20402300
+        },
+        {
+          "date": "2026-12-04",
+          "timestamp": 1796394600,
+          "open": 457.95,
+          "high": 459.16,
+          "low": 446.13,
+          "close": 450,
+          "volume": 28161900
         }
       ]
     },
@@ -27079,48 +27133,12 @@
       "symbol": "META",
       "currency": "USD",
       "exchangeName": "NMS",
-      "regularMarketPrice": 628.96,
-      "previousClose": 569.2,
-      "barsCount": 500,
-      "firstDate": "2024-11-29",
-      "lastDate": "2026-11-27",
+      "regularMarketPrice": 625.7,
+      "previousClose": 613.78,
+      "barsCount": 501,
+      "firstDate": "2024-12-05",
+      "lastDate": "2026-12-04",
       "bars": [
-        {
-          "date": "2024-11-29",
-          "timestamp": 1732890600,
-          "open": 569,
-          "high": 578.46,
-          "low": 566.9,
-          "close": 574.32,
-          "volume": 7130500
-        },
-        {
-          "date": "2024-12-02",
-          "timestamp": 1733149800,
-          "open": 577.5,
-          "high": 594.5,
-          "low": 575.57,
-          "close": 592.83,
-          "volume": 12522400
-        },
-        {
-          "date": "2024-12-03",
-          "timestamp": 1733236200,
-          "open": 595,
-          "high": 614.2,
-          "low": 591.25,
-          "close": 613.65,
-          "volume": 14907200
-        },
-        {
-          "date": "2024-12-04",
-          "timestamp": 1733322600,
-          "open": 612.96,
-          "high": 617.78,
-          "low": 605.1,
-          "close": 613.78,
-          "volume": 14697000
-        },
         {
           "date": "2024-12-05",
           "timestamp": 1733409000,
@@ -31584,6 +31602,51 @@
           "low": 620.8,
           "close": 628.96,
           "volume": 11143500
+        },
+        {
+          "date": "2026-11-30",
+          "timestamp": 1796049000,
+          "open": 630.83,
+          "high": 641.85,
+          "low": 621.8,
+          "close": 633.47,
+          "volume": 19381400
+        },
+        {
+          "date": "2026-12-01",
+          "timestamp": 1796135400,
+          "open": 633.85,
+          "high": 652.55,
+          "low": 631.79,
+          "close": 647.97,
+          "volume": 14918200
+        },
+        {
+          "date": "2026-12-02",
+          "timestamp": 1796221800,
+          "open": 651.24,
+          "high": 655.75,
+          "low": 637.71,
+          "close": 646.3,
+          "volume": 12072300
+        },
+        {
+          "date": "2026-12-03",
+          "timestamp": 1796308200,
+          "open": 636.37,
+          "high": 636.97,
+          "low": 625,
+          "close": 627.51,
+          "volume": 10509200
+        },
+        {
+          "date": "2026-12-04",
+          "timestamp": 1796394600,
+          "open": 631.17,
+          "high": 651.29,
+          "low": 622.45,
+          "close": 625.7,
+          "volume": 13591400
         }
       ]
     },
@@ -31591,48 +31654,12 @@
       "symbol": "AMZN",
       "currency": "USD",
       "exchangeName": "NMS",
-      "regularMarketPrice": 254.12,
-      "previousClose": 205.74,
-      "barsCount": 500,
-      "firstDate": "2024-11-29",
-      "lastDate": "2026-11-27",
+      "regularMarketPrice": 254.52,
+      "previousClose": 218.16,
+      "barsCount": 501,
+      "firstDate": "2024-12-05",
+      "lastDate": "2026-12-04",
       "bars": [
-        {
-          "date": "2024-11-29",
-          "timestamp": 1732890600,
-          "open": 205.83,
-          "high": 208.2,
-          "low": 204.59,
-          "close": 207.89,
-          "volume": 24892400
-        },
-        {
-          "date": "2024-12-02",
-          "timestamp": 1733149800,
-          "open": 209.96,
-          "high": 212.99,
-          "low": 209.51,
-          "close": 210.71,
-          "volume": 39523200
-        },
-        {
-          "date": "2024-12-03",
-          "timestamp": 1733236200,
-          "open": 210.31,
-          "high": 214.02,
-          "low": 209.65,
-          "close": 213.44,
-          "volume": 32214800
-        },
-        {
-          "date": "2024-12-04",
-          "timestamp": 1733322600,
-          "open": 215.96,
-          "high": 220,
-          "low": 215.75,
-          "close": 218.16,
-          "volume": 48745700
-        },
         {
           "date": "2024-12-05",
           "timestamp": 1733409000,
@@ -36096,6 +36123,51 @@
           "low": 248.45,
           "close": 254.12,
           "volume": 27263100
+        },
+        {
+          "date": "2026-11-30",
+          "timestamp": 1796049000,
+          "open": 256.69,
+          "high": 261.19,
+          "low": 255.63,
+          "close": 258.74,
+          "volume": 45768400
+        },
+        {
+          "date": "2026-12-01",
+          "timestamp": 1796135400,
+          "open": 254.2,
+          "high": 262.96,
+          "low": 251.11,
+          "close": 262.48,
+          "volume": 56756400
+        },
+        {
+          "date": "2026-12-02",
+          "timestamp": 1796221800,
+          "open": 264.95,
+          "high": 267,
+          "low": 260.89,
+          "close": 262.47,
+          "volume": 56888500
+        },
+        {
+          "date": "2026-12-03",
+          "timestamp": 1796308200,
+          "open": 258.13,
+          "high": 260.96,
+          "low": 255.18,
+          "close": 258.78,
+          "volume": 34739100
+        },
+        {
+          "date": "2026-12-04",
+          "timestamp": 1796394600,
+          "open": 255.93,
+          "high": 259.43,
+          "low": 252.33,
+          "close": 254.52,
+          "volume": 37632700
         }
       ]
     },
@@ -36103,48 +36175,12 @@
       "symbol": "GOOGL",
       "currency": "USD",
       "exchangeName": "NMS",
-      "regularMarketPrice": 274.96,
-      "previousClose": 169.23,
-      "barsCount": 500,
-      "firstDate": "2024-11-29",
-      "lastDate": "2026-11-27",
+      "regularMarketPrice": 285.39,
+      "previousClose": 174.37,
+      "barsCount": 501,
+      "firstDate": "2024-12-05",
+      "lastDate": "2026-12-04",
       "bars": [
-        {
-          "date": "2024-11-29",
-          "timestamp": 1732890600,
-          "open": 168.5,
-          "high": 169.43,
-          "low": 167.16,
-          "close": 168.95,
-          "volume": 14257200
-        },
-        {
-          "date": "2024-12-02",
-          "timestamp": 1733149800,
-          "open": 168.77,
-          "high": 172.08,
-          "low": 168.57,
-          "close": 171.49,
-          "volume": 23789100
-        },
-        {
-          "date": "2024-12-03",
-          "timestamp": 1733236200,
-          "open": 171.49,
-          "high": 172.68,
-          "low": 170.85,
-          "close": 171.34,
-          "volume": 22248700
-        },
-        {
-          "date": "2024-12-04",
-          "timestamp": 1733322600,
-          "open": 171.15,
-          "high": 174.91,
-          "low": 171.06,
-          "close": 174.37,
-          "volume": 31615100
-        },
         {
           "date": "2024-12-05",
           "timestamp": 1733409000,
@@ -40608,6 +40644,51 @@
           "low": 270.03,
           "close": 274.96,
           "volume": 22623000
+        },
+        {
+          "date": "2026-11-30",
+          "timestamp": 1796049000,
+          "open": 278.46,
+          "high": 296,
+          "low": 278.3,
+          "close": 295.16,
+          "volume": 70487000
+        },
+        {
+          "date": "2026-12-01",
+          "timestamp": 1796135400,
+          "open": 295.29,
+          "high": 301.68,
+          "low": 294.55,
+          "close": 299.98,
+          "volume": 41877600
+        },
+        {
+          "date": "2026-12-02",
+          "timestamp": 1796221800,
+          "open": 298.42,
+          "high": 299.94,
+          "low": 290.8,
+          "close": 291.63,
+          "volume": 35797300
+        },
+        {
+          "date": "2026-12-03",
+          "timestamp": 1796308200,
+          "open": 289.91,
+          "high": 292.15,
+          "low": 288.77,
+          "close": 291.71,
+          "volume": 27739300
+        },
+        {
+          "date": "2026-12-04",
+          "timestamp": 1796394600,
+          "open": 289.53,
+          "high": 294.42,
+          "low": 283.34,
+          "close": 285.39,
+          "volume": 28694100
         }
       ]
     },
@@ -40615,48 +40696,12 @@
       "symbol": "QQQ",
       "currency": "USD",
       "exchangeName": "NGM",
-      "regularMarketPrice": 650.99,
-      "previousClose": 505.3,
-      "barsCount": 500,
-      "firstDate": "2024-11-29",
-      "lastDate": "2026-11-27",
+      "regularMarketPrice": 654.41,
+      "previousClose": 523.26,
+      "barsCount": 501,
+      "firstDate": "2024-12-05",
+      "lastDate": "2026-12-04",
       "bars": [
-        {
-          "date": "2024-11-29",
-          "timestamp": 1732890600,
-          "open": 505.93,
-          "high": 510.34,
-          "low": 505.31,
-          "close": 509.74,
-          "volume": 15334000
-        },
-        {
-          "date": "2024-12-02",
-          "timestamp": 1733149800,
-          "open": 511.01,
-          "high": 516.26,
-          "low": 510.62,
-          "close": 515.29,
-          "volume": 25147200
-        },
-        {
-          "date": "2024-12-03",
-          "timestamp": 1733236200,
-          "open": 513.95,
-          "high": 517.15,
-          "low": 513.37,
-          "close": 516.87,
-          "volume": 18597900
-        },
-        {
-          "date": "2024-12-04",
-          "timestamp": 1733322600,
-          "open": 520.32,
-          "high": 523.52,
-          "low": 519.6,
-          "close": 523.26,
-          "volume": 26086200
-        },
         {
           "date": "2024-12-05",
           "timestamp": 1733409000,
@@ -45120,6 +45165,51 @@
           "low": 636.72,
           "close": 650.99,
           "volume": 35503700
+        },
+        {
+          "date": "2026-11-30",
+          "timestamp": 1796049000,
+          "open": 655.79,
+          "high": 661.76,
+          "low": 653.39,
+          "close": 658.15,
+          "volume": 50402600
+        },
+        {
+          "date": "2026-12-01",
+          "timestamp": 1796135400,
+          "open": 661.38,
+          "high": 671.01,
+          "low": 659.5,
+          "close": 670.01,
+          "volume": 50007400
+        },
+        {
+          "date": "2026-12-02",
+          "timestamp": 1796221800,
+          "open": 665.46,
+          "high": 669.61,
+          "low": 662.01,
+          "close": 666.26,
+          "volume": 37640400
+        },
+        {
+          "date": "2026-12-03",
+          "timestamp": 1796308200,
+          "open": 663.53,
+          "high": 675.47,
+          "low": 663.42,
+          "close": 672.16,
+          "volume": 39673300
+        },
+        {
+          "date": "2026-12-04",
+          "timestamp": 1796394600,
+          "open": 660.76,
+          "high": 663.93,
+          "low": 652.06,
+          "close": 654.41,
+          "volume": 53018200
         }
       ]
     },
@@ -45127,48 +45217,12 @@
       "symbol": "SPY",
       "currency": "USD",
       "exchangeName": "PCX",
-      "regularMarketPrice": 728.32,
-      "previousClose": 598.83,
-      "barsCount": 500,
-      "firstDate": "2024-11-29",
-      "lastDate": "2026-11-27",
+      "regularMarketPrice": 728.08,
+      "previousClose": 607.66,
+      "barsCount": 501,
+      "firstDate": "2024-12-05",
+      "lastDate": "2026-12-04",
       "bars": [
-        {
-          "date": "2024-11-29",
-          "timestamp": 1732890600,
-          "open": 599.66,
-          "high": 603.35,
-          "low": 599.38,
-          "close": 602.55,
-          "volume": 30177400
-        },
-        {
-          "date": "2024-12-02",
-          "timestamp": 1733149800,
-          "open": 602.97,
-          "high": 604.32,
-          "low": 602.47,
-          "close": 603.63,
-          "volume": 31746000
-        },
-        {
-          "date": "2024-12-03",
-          "timestamp": 1733236200,
-          "open": 603.39,
-          "high": 604.16,
-          "low": 602.34,
-          "close": 603.91,
-          "volume": 26906600
-        },
-        {
-          "date": "2024-12-04",
-          "timestamp": 1733322600,
-          "open": 605.63,
-          "high": 607.91,
-          "low": 604.95,
-          "close": 607.66,
-          "volume": 42787600
-        },
         {
           "date": "2024-12-05",
           "timestamp": 1733409000,
@@ -49632,6 +49686,51 @@
           "low": 719.61,
           "close": 728.32,
           "volume": 40442200
+        },
+        {
+          "date": "2026-11-30",
+          "timestamp": 1796049000,
+          "open": 731.83,
+          "high": 735.74,
+          "low": 728.83,
+          "close": 732.92,
+          "volume": 59930700
+        },
+        {
+          "date": "2026-12-01",
+          "timestamp": 1796135400,
+          "open": 735.52,
+          "high": 740.24,
+          "low": 733.44,
+          "close": 739.05,
+          "volume": 42127600
+        },
+        {
+          "date": "2026-12-02",
+          "timestamp": 1796221800,
+          "open": 737.95,
+          "high": 741.32,
+          "low": 736.75,
+          "close": 738.86,
+          "volume": 34491100
+        },
+        {
+          "date": "2026-12-03",
+          "timestamp": 1796308200,
+          "open": 733.1,
+          "high": 740.74,
+          "low": 732.98,
+          "close": 739.18,
+          "volume": 36769500
+        },
+        {
+          "date": "2026-12-04",
+          "timestamp": 1796394600,
+          "open": 734.11,
+          "high": 736.2,
+          "low": 725.67,
+          "close": 728.08,
+          "volume": 53833000
         }
       ]
     },
@@ -49639,39 +49738,12 @@
       "symbol": "XAUUSD",
       "currency": "USD",
       "exchangeName": "CMX",
-      "regularMarketPrice": 3668.5,
-      "previousClose": 2639.9,
-      "barsCount": 502,
-      "firstDate": "2024-11-29",
-      "lastDate": "2026-11-27",
+      "regularMarketPrice": 3820.1,
+      "previousClose": 2676.2,
+      "barsCount": 504,
+      "firstDate": "2024-12-04",
+      "lastDate": "2026-12-04",
       "bars": [
-        {
-          "date": "2024-11-29",
-          "timestamp": 1732890600,
-          "open": 2636.3999,
-          "high": 2664.3,
-          "low": 2620.7,
-          "close": 2657,
-          "volume": 180756
-        },
-        {
-          "date": "2024-12-02",
-          "timestamp": 1733115600,
-          "open": 2673.8,
-          "high": 2678.5,
-          "low": 2644.5,
-          "close": 2658.5,
-          "volume": 163543
-        },
-        {
-          "date": "2024-12-03",
-          "timestamp": 1733202000,
-          "open": 2662,
-          "high": 2678.3999,
-          "low": 2656.6001,
-          "close": 2667.8999,
-          "volume": 140965
-        },
         {
           "date": "2024-12-04",
           "timestamp": 1733288400,
@@ -54157,11 +54229,56 @@
         {
           "date": "2026-11-27",
           "timestamp": 1795789800,
-          "open": 3619.8,
-          "high": 3712.8,
-          "low": 3578.8,
-          "close": 3668.5,
-          "volume": 228331
+          "open": 3590.3,
+          "high": 3683.5,
+          "low": 3549.8999,
+          "close": 3639.6001,
+          "volume": 234292
+        },
+        {
+          "date": "2026-11-30",
+          "timestamp": 1796014800,
+          "open": 3684.1001,
+          "high": 3731.3,
+          "low": 3634.6001,
+          "close": 3665.8,
+          "volume": 132637
+        },
+        {
+          "date": "2026-12-01",
+          "timestamp": 1796101200,
+          "open": 3653,
+          "high": 3704.2,
+          "low": 3613.1001,
+          "close": 3627.7,
+          "volume": 144623
+        },
+        {
+          "date": "2026-12-02",
+          "timestamp": 1796187600,
+          "open": 3633,
+          "high": 3706,
+          "low": 3594.8,
+          "close": 3679.5,
+          "volume": 131884
+        },
+        {
+          "date": "2026-12-03",
+          "timestamp": 1796274000,
+          "open": 3687.1001,
+          "high": 3803.6001,
+          "low": 3662.8999,
+          "close": 3770.8999,
+          "volume": 217253
+        },
+        {
+          "date": "2026-12-04",
+          "timestamp": 1796360400,
+          "open": 3759.1001,
+          "high": 3821.8,
+          "low": 3653.6001,
+          "close": 3820.1001,
+          "volume": 191479
         }
       ]
     },
@@ -54169,75 +54286,12 @@
       "symbol": "BTC-USD",
       "currency": "USD",
       "exchangeName": "CCC",
-      "regularMarketPrice": 59850.51,
-      "previousClose": 95652.47,
+      "regularMarketPrice": 43727.99,
+      "previousClose": 96593.57,
       "barsCount": 730,
-      "firstDate": "2024-11-28",
-      "lastDate": "2026-11-28",
+      "firstDate": "2024-12-05",
+      "lastDate": "2026-12-05",
       "bars": [
-        {
-          "date": "2024-11-28",
-          "timestamp": 1732752000,
-          "open": 95954.9453,
-          "high": 96650.2031,
-          "low": 94677.3516,
-          "close": 95652.4688,
-          "volume": 52260008261
-        },
-        {
-          "date": "2024-11-29",
-          "timestamp": 1732838400,
-          "open": 95653.9531,
-          "high": 98693.1719,
-          "low": 95407.8828,
-          "close": 97461.5234,
-          "volume": 54968682476
-        },
-        {
-          "date": "2024-11-30",
-          "timestamp": 1732924800,
-          "open": 97468.8125,
-          "high": 97499.3438,
-          "low": 96144.2188,
-          "close": 96449.0547,
-          "volume": 31634227866
-        },
-        {
-          "date": "2024-12-01",
-          "timestamp": 1733011200,
-          "open": 96461.3359,
-          "high": 97888.125,
-          "low": 95770.1875,
-          "close": 97279.7891,
-          "volume": 36590695296
-        },
-        {
-          "date": "2024-12-02",
-          "timestamp": 1733097600,
-          "open": 97276.0078,
-          "high": 98152.6016,
-          "low": 94482.8672,
-          "close": 95865.3047,
-          "volume": 72680784305
-        },
-        {
-          "date": "2024-12-03",
-          "timestamp": 1733184000,
-          "open": 95854.5938,
-          "high": 96297.2031,
-          "low": 93629.5625,
-          "close": 96002.1641,
-          "volume": 67067810961
-        },
-        {
-          "date": "2024-12-04",
-          "timestamp": 1733270400,
-          "open": 95988.5313,
-          "high": 99207.3281,
-          "low": 94660.5234,
-          "close": 98768.5313,
-          "volume": 77199817112
-        },
         {
           "date": "2024-12-05",
           "timestamp": 1733356800,
@@ -60737,13 +60791,76 @@
           "volume": 21740250213
         },
         {
+          "date": "2026-11-27",
+          "timestamp": 1795737600,
+          "open": 60494.7109,
+          "high": 62104.9023,
+          "low": 58759.4688,
+          "close": 59866.3711,
+          "volume": 32034442369
+        },
+        {
           "date": "2026-11-28",
           "timestamp": 1795824000,
-          "open": 59866.0664,
-          "high": 60164.1914,
-          "low": 59838.6523,
-          "close": 59850.5117,
-          "volume": 29743134720
+          "open": 59866.3711,
+          "high": 60198.0898,
+          "low": 58896.0781,
+          "close": 59321.4219,
+          "volume": 13208591028
+        },
+        {
+          "date": "2026-11-29",
+          "timestamp": 1795910400,
+          "open": 59321.4219,
+          "high": 60892.5469,
+          "low": 58270.1211,
+          "close": 59959.4844,
+          "volume": 22356818350
+        },
+        {
+          "date": "2026-11-30",
+          "timestamp": 1795996800,
+          "open": 59959.4844,
+          "high": 60558.7305,
+          "low": 57809.5586,
+          "close": 59535.6602,
+          "volume": 30088675804
+        },
+        {
+          "date": "2026-12-01",
+          "timestamp": 1796083200,
+          "open": 59535.6602,
+          "high": 61417.125,
+          "low": 59202.9492,
+          "close": 59621.582,
+          "volume": 30630103883
+        },
+        {
+          "date": "2026-12-02",
+          "timestamp": 1796169600,
+          "open": 59621.582,
+          "high": 60655.293,
+          "low": 58739.6875,
+          "close": 58867.9922,
+          "volume": 23911390138
+        },
+        {
+          "date": "2026-12-03",
+          "timestamp": 1796256000,
+          "open": 58867.9922,
+          "high": 59564.375,
+          "low": 50785.4141,
+          "close": 52760.8906,
+          "volume": 137902486079
+        },
+        {
+          "date": "2026-12-05",
+          "timestamp": 1796428800,
+          "open": 45419.4102,
+          "high": 45419.4102,
+          "low": 43277.9883,
+          "close": 43727.9883,
+          "volume": 103243300864
         }
       ]
     },
@@ -60751,75 +60868,12 @@
       "symbol": "ETH-USD",
       "currency": "USD",
       "exchangeName": "CCC",
-      "regularMarketPrice": 1661.56,
-      "previousClose": 3579.8115,
+      "regularMarketPrice": 1376.06,
+      "previousClose": 3811.0083,
       "barsCount": 730,
-      "firstDate": "2024-11-28",
-      "lastDate": "2026-11-28",
+      "firstDate": "2024-12-05",
+      "lastDate": "2026-12-05",
       "bars": [
-        {
-          "date": "2024-11-28",
-          "timestamp": 1732752000,
-          "open": 3656.6096,
-          "high": 3664.8782,
-          "low": 3531.8706,
-          "close": 3579.8115,
-          "volume": 32362724276
-        },
-        {
-          "date": "2024-11-29",
-          "timestamp": 1732838400,
-          "open": 3579.9106,
-          "high": 3647.2644,
-          "low": 3538.4468,
-          "close": 3593.4944,
-          "volume": 27622629486
-        },
-        {
-          "date": "2024-11-30",
-          "timestamp": 1732924800,
-          "open": 3593.5981,
-          "high": 3739.9348,
-          "low": 3572.2542,
-          "close": 3705.7053,
-          "volume": 30670867436
-        },
-        {
-          "date": "2024-12-01",
-          "timestamp": 1733011200,
-          "open": 3706.6199,
-          "high": 3747.4553,
-          "low": 3663.2341,
-          "close": 3711.165,
-          "volume": 28018113530
-        },
-        {
-          "date": "2024-12-02",
-          "timestamp": 1733097600,
-          "open": 3710.4954,
-          "high": 3761.343,
-          "low": 3557.2522,
-          "close": 3644.1985,
-          "volume": 47284967570
-        },
-        {
-          "date": "2024-12-03",
-          "timestamp": 1733184000,
-          "open": 3643.7422,
-          "high": 3670.2197,
-          "low": 3504.2263,
-          "close": 3620.7117,
-          "volume": 36839829742
-        },
-        {
-          "date": "2024-12-04",
-          "timestamp": 1733270400,
-          "open": 3620.0376,
-          "high": 3895.1743,
-          "low": 3617.7446,
-          "close": 3841.3311,
-          "volume": 56799745752
-        },
         {
           "date": "2024-12-05",
           "timestamp": 1733356800,
@@ -67319,13 +67373,76 @@
           "volume": 7626766254
         },
         {
+          "date": "2026-11-27",
+          "timestamp": 1795737600,
+          "open": 1687.7418,
+          "high": 1750.4845,
+          "low": 1633.462,
+          "close": 1661.0833,
+          "volume": 11707197206
+        },
+        {
           "date": "2026-11-28",
           "timestamp": 1795824000,
-          "open": 1661.0398,
-          "high": 1669.1559,
-          "low": 1660.0768,
-          "close": 1661.5601,
-          "volume": 10820953088
+          "open": 1661.0833,
+          "high": 1670.5952,
+          "low": 1634.1688,
+          "close": 1645.991,
+          "volume": 6809819797
+        },
+        {
+          "date": "2026-11-29",
+          "timestamp": 1795910400,
+          "open": 1645.991,
+          "high": 1677.0016,
+          "low": 1603.6057,
+          "close": 1654.6525,
+          "volume": 8152288900
+        },
+        {
+          "date": "2026-11-30",
+          "timestamp": 1795996800,
+          "open": 1654.6525,
+          "high": 1687.9999,
+          "low": 1616.7324,
+          "close": 1663.0746,
+          "volume": 10584927323
+        },
+        {
+          "date": "2026-12-01",
+          "timestamp": 1796083200,
+          "open": 1663.0746,
+          "high": 1722.6073,
+          "low": 1649.3157,
+          "close": 1661.6531,
+          "volume": 11473706901
+        },
+        {
+          "date": "2026-12-02",
+          "timestamp": 1796169600,
+          "open": 1661.6531,
+          "high": 1695.778,
+          "low": 1637.2897,
+          "close": 1645.0164,
+          "volume": 8306849483
+        },
+        {
+          "date": "2026-12-03",
+          "timestamp": 1796256000,
+          "open": 1645.0164,
+          "high": 1668.3796,
+          "low": 1480.2126,
+          "close": 1610.955,
+          "volume": 34275687772
+        },
+        {
+          "date": "2026-12-05",
+          "timestamp": 1796428800,
+          "open": 1413.0953,
+          "high": 1422.0745,
+          "low": 1360.8191,
+          "close": 1376.0601,
+          "volume": 34649821184
         }
       ]
     },
@@ -67333,48 +67450,12 @@
       "symbol": "PLTR",
       "currency": "USD",
       "exchangeName": "NMS",
-      "regularMarketPrice": 172.17,
-      "previousClose": 66.05,
-      "barsCount": 500,
-      "firstDate": "2024-11-29",
-      "lastDate": "2026-11-27",
+      "regularMarketPrice": 177.92,
+      "previousClose": 69.85,
+      "barsCount": 501,
+      "firstDate": "2024-12-05",
+      "lastDate": "2026-12-04",
       "bars": [
-        {
-          "date": "2024-11-29",
-          "timestamp": 1732890600,
-          "open": 65.89,
-          "high": 67.16,
-          "low": 65.47,
-          "close": 67.08,
-          "volume": 30104000
-        },
-        {
-          "date": "2024-12-02",
-          "timestamp": 1733149800,
-          "open": 67.44,
-          "high": 67.88,
-          "low": 65.96,
-          "close": 66.39,
-          "volume": 46405000
-        },
-        {
-          "date": "2024-12-03",
-          "timestamp": 1733236200,
-          "open": 66.41,
-          "high": 71.37,
-          "low": 66.15,
-          "close": 70.96,
-          "volume": 100751400
-        },
-        {
-          "date": "2024-12-04",
-          "timestamp": 1733322600,
-          "open": 71.13,
-          "high": 71.18,
-          "low": 67.28,
-          "close": 69.85,
-          "volume": 86284800
-        },
         {
           "date": "2024-12-05",
           "timestamp": 1733409000,
@@ -71838,6 +71919,51 @@
           "low": 164.8,
           "close": 172.17,
           "volume": 15054500
+        },
+        {
+          "date": "2026-11-30",
+          "timestamp": 1796049000,
+          "open": 173.38,
+          "high": 174.17,
+          "low": 168.29,
+          "close": 168.39,
+          "volume": 30043300
+        },
+        {
+          "date": "2026-12-01",
+          "timestamp": 1796135400,
+          "open": 170.74,
+          "high": 182.37,
+          "low": 170.65,
+          "close": 180.55,
+          "volume": 27195900
+        },
+        {
+          "date": "2026-12-02",
+          "timestamp": 1796221800,
+          "open": 180.56,
+          "high": 184.36,
+          "low": 179.911,
+          "close": 183.84,
+          "volume": 18289200
+        },
+        {
+          "date": "2026-12-03",
+          "timestamp": 1796308200,
+          "open": 183.725,
+          "high": 184.885,
+          "low": 180.93,
+          "close": 181.77,
+          "volume": 15447400
+        },
+        {
+          "date": "2026-12-04",
+          "timestamp": 1796394600,
+          "open": 179.735,
+          "high": 184.395,
+          "low": 176.822,
+          "close": 177.92,
+          "volume": 14713200
         }
       ]
     },
@@ -71845,48 +71971,12 @@
       "symbol": "TSM",
       "currency": "USD",
       "exchangeName": "NYQ",
-      "regularMarketPrice": 353.34,
-      "previousClose": 181.19,
-      "barsCount": 500,
-      "firstDate": "2024-11-29",
-      "lastDate": "2026-11-27",
+      "regularMarketPrice": 358.41,
+      "previousClose": 200.69,
+      "barsCount": 501,
+      "firstDate": "2024-12-05",
+      "lastDate": "2026-12-04",
       "bars": [
-        {
-          "date": "2024-11-29",
-          "timestamp": 1732890600,
-          "open": 181.51,
-          "high": 186.95,
-          "low": 181.18,
-          "close": 184.66,
-          "volume": 8045300
-        },
-        {
-          "date": "2024-12-02",
-          "timestamp": 1733149800,
-          "open": 189.34,
-          "high": 195.29,
-          "low": 188.94,
-          "close": 194.4,
-          "volume": 16646900
-        },
-        {
-          "date": "2024-12-03",
-          "timestamp": 1733236200,
-          "open": 193.5,
-          "high": 199,
-          "low": 192.6,
-          "close": 198.89,
-          "volume": 11217700
-        },
-        {
-          "date": "2024-12-04",
-          "timestamp": 1733322600,
-          "open": 199.85,
-          "high": 202.6,
-          "low": 198.27,
-          "close": 200.69,
-          "volume": 12761100
-        },
         {
           "date": "2024-12-05",
           "timestamp": 1733409000,
@@ -76350,6 +76440,51 @@
           "low": 344.6,
           "close": 353.34,
           "volume": 9487400
+        },
+        {
+          "date": "2026-11-30",
+          "timestamp": 1796049000,
+          "open": 366,
+          "high": 369.69,
+          "low": 362.8,
+          "close": 365.37,
+          "volume": 17359500
+        },
+        {
+          "date": "2026-12-01",
+          "timestamp": 1796135400,
+          "open": 371.36,
+          "high": 379.24,
+          "low": 367.9,
+          "close": 378.32,
+          "volume": 13854400
+        },
+        {
+          "date": "2026-12-02",
+          "timestamp": 1796221800,
+          "open": 373.02,
+          "high": 375.7,
+          "low": 365.51,
+          "close": 370.61,
+          "volume": 8784900
+        },
+        {
+          "date": "2026-12-03",
+          "timestamp": 1796308200,
+          "open": 372.26,
+          "high": 381.87,
+          "low": 372.13,
+          "close": 376.05,
+          "volume": 9660200
+        },
+        {
+          "date": "2026-12-04",
+          "timestamp": 1796394600,
+          "open": 360.42,
+          "high": 363.93,
+          "low": 356.34,
+          "close": 358.41,
+          "volume": 13904500
         }
       ]
     },
@@ -76357,48 +76492,12 @@
       "symbol": "AVGO",
       "currency": "USD",
       "exchangeName": "NMS",
-      "regularMarketPrice": 312.34,
-      "previousClose": 159.67,
-      "barsCount": 500,
-      "firstDate": "2024-11-29",
-      "lastDate": "2026-11-27",
+      "regularMarketPrice": 317.18,
+      "previousClose": 170.56,
+      "barsCount": 501,
+      "firstDate": "2024-12-05",
+      "lastDate": "2026-12-04",
       "bars": [
-        {
-          "date": "2024-11-29",
-          "timestamp": 1732890600,
-          "open": 159.57,
-          "high": 162.69,
-          "low": 159.08,
-          "close": 162.08,
-          "volume": 11024000
-        },
-        {
-          "date": "2024-12-02",
-          "timestamp": 1733149800,
-          "open": 162.95,
-          "high": 168.38,
-          "low": 162.75,
-          "close": 166.51,
-          "volume": 21472400
-        },
-        {
-          "date": "2024-12-03",
-          "timestamp": 1733236200,
-          "open": 164.48,
-          "high": 168.27,
-          "low": 164.03,
-          "close": 168.15,
-          "volume": 17024400
-        },
-        {
-          "date": "2024-12-04",
-          "timestamp": 1733322600,
-          "open": 173.44,
-          "high": 175.39,
-          "low": 168.56,
-          "close": 170.56,
-          "volume": 32748200
-        },
         {
           "date": "2024-12-05",
           "timestamp": 1733409000,
@@ -80862,6 +80961,51 @@
           "low": 304.75,
           "close": 312.34,
           "volume": 17092000
+        },
+        {
+          "date": "2026-11-30",
+          "timestamp": 1796049000,
+          "open": 323.03,
+          "high": 329.82,
+          "low": 318.8,
+          "close": 324.3,
+          "volume": 35686800
+        },
+        {
+          "date": "2026-12-01",
+          "timestamp": 1796135400,
+          "open": 332.51,
+          "high": 346.06,
+          "low": 330,
+          "close": 341.86,
+          "volume": 26396900
+        },
+        {
+          "date": "2026-12-02",
+          "timestamp": 1796221800,
+          "open": 340.04,
+          "high": 343.88,
+          "low": 334.93,
+          "close": 340.36,
+          "volume": 17673800
+        },
+        {
+          "date": "2026-12-03",
+          "timestamp": 1796308200,
+          "open": 343.57,
+          "high": 345.67,
+          "low": 337.81,
+          "close": 344.08,
+          "volume": 16564700
+        },
+        {
+          "date": "2026-12-04",
+          "timestamp": 1796394600,
+          "open": 328.03,
+          "high": 328.92,
+          "low": 312.8,
+          "close": 317.18,
+          "volume": 28200900
         }
       ]
     },
@@ -80869,48 +81013,12 @@
       "symbol": "CRWD",
       "currency": "USD",
       "exchangeName": "NMS",
-      "regularMarketPrice": 217.2,
-      "previousClose": 86.897,
-      "barsCount": 500,
-      "firstDate": "2024-11-29",
-      "lastDate": "2026-11-27",
+      "regularMarketPrice": 267.31,
+      "previousClose": 91.04,
+      "barsCount": 501,
+      "firstDate": "2024-12-05",
+      "lastDate": "2026-12-04",
       "bars": [
-        {
-          "date": "2024-11-29",
-          "timestamp": 1732890600,
-          "open": 87.375,
-          "high": 87.54,
-          "low": 86.18,
-          "close": 86.4925,
-          "volume": 9702000
-        },
-        {
-          "date": "2024-12-02",
-          "timestamp": 1733149800,
-          "open": 86.225,
-          "high": 88.585,
-          "low": 84.14,
-          "close": 86.7,
-          "volume": 21861200
-        },
-        {
-          "date": "2024-12-03",
-          "timestamp": 1733236200,
-          "open": 86.25,
-          "high": 87.9875,
-          "low": 85.85,
-          "close": 87.4875,
-          "volume": 14327600
-        },
-        {
-          "date": "2024-12-04",
-          "timestamp": 1733322600,
-          "open": 88.275,
-          "high": 91.61,
-          "low": 87.125,
-          "close": 91.04,
-          "volume": 20255600
-        },
         {
           "date": "2024-12-05",
           "timestamp": 1733409000,
@@ -85374,6 +85482,51 @@
           "low": 205.77,
           "close": 217.2,
           "volume": 8953200
+        },
+        {
+          "date": "2026-11-30",
+          "timestamp": 1796049000,
+          "open": 222.61,
+          "high": 236.07,
+          "low": 221.01,
+          "close": 235.24,
+          "volume": 17588500
+        },
+        {
+          "date": "2026-12-01",
+          "timestamp": 1796135400,
+          "open": 230.15,
+          "high": 237.69,
+          "low": 230.025,
+          "close": 232.97,
+          "volume": 10495000
+        },
+        {
+          "date": "2026-12-02",
+          "timestamp": 1796221800,
+          "open": 228.02,
+          "high": 239.61,
+          "low": 222.36,
+          "close": 239.25,
+          "volume": 11029700
+        },
+        {
+          "date": "2026-12-03",
+          "timestamp": 1796308200,
+          "open": 260.75,
+          "high": 278.37,
+          "low": 259.67,
+          "close": 271.62,
+          "volume": 23052300
+        },
+        {
+          "date": "2026-12-04",
+          "timestamp": 1796394600,
+          "open": 270.985,
+          "high": 274.664,
+          "low": 262.3,
+          "close": 267.31,
+          "volume": 11710300
         }
       ]
     },
@@ -85381,48 +85534,12 @@
       "symbol": "ARM",
       "currency": "USD",
       "exchangeName": "NMS",
-      "regularMarketPrice": 171.55,
-      "previousClose": 133.37,
-      "barsCount": 500,
-      "firstDate": "2024-11-29",
-      "lastDate": "2026-11-27",
+      "regularMarketPrice": 161.39,
+      "previousClose": 141.3,
+      "barsCount": 501,
+      "firstDate": "2024-12-05",
+      "lastDate": "2026-12-04",
       "bars": [
-        {
-          "date": "2024-11-29",
-          "timestamp": 1732890600,
-          "open": 133.04,
-          "high": 137.28,
-          "low": 132.59,
-          "close": 134.29,
-          "volume": 2491300
-        },
-        {
-          "date": "2024-12-02",
-          "timestamp": 1733149800,
-          "open": 134.2,
-          "high": 141.4,
-          "low": 134.2,
-          "close": 140.34,
-          "volume": 5504000
-        },
-        {
-          "date": "2024-12-03",
-          "timestamp": 1733236200,
-          "open": 139.5,
-          "high": 142.3,
-          "low": 139.44,
-          "close": 140.38,
-          "volume": 3954600
-        },
-        {
-          "date": "2024-12-04",
-          "timestamp": 1733322600,
-          "open": 142.5,
-          "high": 144.54,
-          "low": 141.06,
-          "close": 141.3,
-          "volume": 2959800
-        },
         {
           "date": "2024-12-05",
           "timestamp": 1733409000,
@@ -89886,6 +90003,51 @@
           "low": 161.12,
           "close": 171.55,
           "volume": 2938500
+        },
+        {
+          "date": "2026-11-30",
+          "timestamp": 1796049000,
+          "open": 176.01,
+          "high": 178.12,
+          "low": 168.34,
+          "close": 171.32,
+          "volume": 5342100
+        },
+        {
+          "date": "2026-12-01",
+          "timestamp": 1796135400,
+          "open": 176.665,
+          "high": 181.99,
+          "low": 172.643,
+          "close": 179.48,
+          "volume": 5222800
+        },
+        {
+          "date": "2026-12-02",
+          "timestamp": 1796221800,
+          "open": 173.24,
+          "high": 179.52,
+          "low": 172.96,
+          "close": 173.82,
+          "volume": 4264100
+        },
+        {
+          "date": "2026-12-03",
+          "timestamp": 1796308200,
+          "open": 174.62,
+          "high": 185.87,
+          "low": 174.11,
+          "close": 179.63,
+          "volume": 8224300
+        },
+        {
+          "date": "2026-12-04",
+          "timestamp": 1796394600,
+          "open": 164.77,
+          "high": 165.36,
+          "low": 159.62,
+          "close": 161.39,
+          "volume": 8618600
         }
       ]
     },
@@ -89893,48 +90055,12 @@
       "symbol": "VST",
       "currency": "USD",
       "exchangeName": "NYQ",
-      "regularMarketPrice": 122.65,
-      "previousClose": 154.52,
-      "barsCount": 500,
-      "firstDate": "2024-11-29",
-      "lastDate": "2026-11-27",
+      "regularMarketPrice": 129.05,
+      "previousClose": 161.31,
+      "barsCount": 501,
+      "firstDate": "2024-12-05",
+      "lastDate": "2026-12-04",
       "bars": [
-        {
-          "date": "2024-11-29",
-          "timestamp": 1732890600,
-          "open": 158.49,
-          "high": 160.9,
-          "low": 156.73,
-          "close": 159.84,
-          "volume": 2475800
-        },
-        {
-          "date": "2024-12-02",
-          "timestamp": 1733149800,
-          "open": 161.6,
-          "high": 163.33,
-          "low": 153.535,
-          "close": 154.11,
-          "volume": 4843800
-        },
-        {
-          "date": "2024-12-03",
-          "timestamp": 1733236200,
-          "open": 155.64,
-          "high": 158.88,
-          "low": 153.9,
-          "close": 154.16,
-          "volume": 3898800
-        },
-        {
-          "date": "2024-12-04",
-          "timestamp": 1733322600,
-          "open": 158.94,
-          "high": 164.25,
-          "low": 157.01,
-          "close": 161.31,
-          "volume": 5327200
-        },
         {
           "date": "2024-12-05",
           "timestamp": 1733409000,
@@ -94398,6 +94524,51 @@
           "low": 120.8,
           "close": 122.65,
           "volume": 1657300
+        },
+        {
+          "date": "2026-11-30",
+          "timestamp": 1796049000,
+          "open": 124.9,
+          "high": 127.25,
+          "low": 124.26,
+          "close": 126.87,
+          "volume": 5608400
+        },
+        {
+          "date": "2026-12-01",
+          "timestamp": 1796135400,
+          "open": 128.75,
+          "high": 132.14,
+          "low": 127.8,
+          "close": 131.01,
+          "volume": 5002500
+        },
+        {
+          "date": "2026-12-02",
+          "timestamp": 1796221800,
+          "open": 130.84,
+          "high": 135.37,
+          "low": 130.795,
+          "close": 134.14,
+          "volume": 3260400
+        },
+        {
+          "date": "2026-12-03",
+          "timestamp": 1796308200,
+          "open": 135.1,
+          "high": 136.92,
+          "low": 133.48,
+          "close": 133.72,
+          "volume": 3415900
+        },
+        {
+          "date": "2026-12-04",
+          "timestamp": 1796394600,
+          "open": 130.5,
+          "high": 131.31,
+          "low": 128.08,
+          "close": 129.05,
+          "volume": 3281400
         }
       ]
     },
@@ -94405,48 +94576,12 @@
       "symbol": "APP",
       "currency": "USD",
       "exchangeName": "NMS",
-      "regularMarketPrice": 399.21,
-      "previousClose": 328.56,
-      "barsCount": 500,
-      "firstDate": "2024-11-29",
-      "lastDate": "2026-11-27",
+      "regularMarketPrice": 387.49,
+      "previousClose": 373.7,
+      "barsCount": 501,
+      "firstDate": "2024-12-05",
+      "lastDate": "2026-12-04",
       "bars": [
-        {
-          "date": "2024-11-29",
-          "timestamp": 1732890600,
-          "open": 332.5,
-          "high": 343.75,
-          "low": 331.808,
-          "close": 336.75,
-          "volume": 2715200
-        },
-        {
-          "date": "2024-12-02",
-          "timestamp": 1733149800,
-          "open": 335.785,
-          "high": 347.6,
-          "low": 335.785,
-          "close": 340.59,
-          "volume": 3805700
-        },
-        {
-          "date": "2024-12-03",
-          "timestamp": 1733236200,
-          "open": 338,
-          "high": 372.57,
-          "low": 338,
-          "close": 366.55,
-          "volume": 7364800
-        },
-        {
-          "date": "2024-12-04",
-          "timestamp": 1733322600,
-          "open": 373,
-          "high": 384.5,
-          "low": 368,
-          "close": 373.7,
-          "volume": 5787200
-        },
         {
           "date": "2024-12-05",
           "timestamp": 1733409000,
@@ -98910,6 +99045,51 @@
           "low": 387.02,
           "close": 399.21,
           "volume": 2417900
+        },
+        {
+          "date": "2026-11-30",
+          "timestamp": 1796049000,
+          "open": 403,
+          "high": 421.17,
+          "low": 396.39,
+          "close": 408.9,
+          "volume": 8080400
+        },
+        {
+          "date": "2026-12-01",
+          "timestamp": 1796135400,
+          "open": 413.72,
+          "high": 438.21,
+          "low": 408.9,
+          "close": 427.82,
+          "volume": 5287700
+        },
+        {
+          "date": "2026-12-02",
+          "timestamp": 1796221800,
+          "open": 430.03,
+          "high": 433.45,
+          "low": 417.45,
+          "close": 422.37,
+          "volume": 2678200
+        },
+        {
+          "date": "2026-12-03",
+          "timestamp": 1796308200,
+          "open": 415.095,
+          "high": 417.53,
+          "low": 390.03,
+          "close": 400.83,
+          "volume": 4193900
+        },
+        {
+          "date": "2026-12-04",
+          "timestamp": 1796394600,
+          "open": 398,
+          "high": 408.87,
+          "low": 378,
+          "close": 387.49,
+          "volume": 4639800
         }
       ]
     },
@@ -98917,48 +99097,12 @@
       "symbol": "NFLX",
       "currency": "USD",
       "exchangeName": "NMS",
-      "regularMarketPrice": 60.93,
-      "previousClose": 87.734,
-      "barsCount": 500,
-      "firstDate": "2024-11-29",
-      "lastDate": "2026-11-27",
+      "regularMarketPrice": 57.98,
+      "previousClose": 91.106,
+      "barsCount": 501,
+      "firstDate": "2024-12-05",
+      "lastDate": "2026-12-04",
       "bars": [
-        {
-          "date": "2024-11-29",
-          "timestamp": 1732890600,
-          "open": 88.217,
-          "high": 89.241,
-          "low": 87.668,
-          "close": 88.681,
-          "volume": 20272000
-        },
-        {
-          "date": "2024-12-02",
-          "timestamp": 1733149800,
-          "open": 88.751,
-          "high": 90.234,
-          "low": 88.412,
-          "close": 89.774,
-          "volume": 23890000
-        },
-        {
-          "date": "2024-12-03",
-          "timestamp": 1733236200,
-          "open": 89.436,
-          "high": 90.269,
-          "low": 88.803,
-          "close": 90.217,
-          "volume": 24016000
-        },
-        {
-          "date": "2024-12-04",
-          "timestamp": 1733322600,
-          "open": 89.805,
-          "high": 91.597,
-          "low": 89.805,
-          "close": 91.106,
-          "volume": 26896000
-        },
         {
           "date": "2024-12-05",
           "timestamp": 1733409000,
@@ -103422,6 +103566,51 @@
           "low": 59.98,
           "close": 60.93,
           "volume": 21680700
+        },
+        {
+          "date": "2026-11-30",
+          "timestamp": 1796049000,
+          "open": 60.46,
+          "high": 61.84,
+          "low": 59.87,
+          "close": 61.58,
+          "volume": 47577400
+        },
+        {
+          "date": "2026-12-01",
+          "timestamp": 1796135400,
+          "open": 61.04,
+          "high": 61.9,
+          "low": 60.79,
+          "close": 61.02,
+          "volume": 32330400
+        },
+        {
+          "date": "2026-12-02",
+          "timestamp": 1796221800,
+          "open": 61,
+          "high": 61.29,
+          "low": 59.65,
+          "close": 60.2,
+          "volume": 33318600
+        },
+        {
+          "date": "2026-12-03",
+          "timestamp": 1796308200,
+          "open": 59.3,
+          "high": 59.9,
+          "low": 58.72,
+          "close": 59.78,
+          "volume": 32980100
+        },
+        {
+          "date": "2026-12-04",
+          "timestamp": 1796394600,
+          "open": 59.98,
+          "high": 60.42,
+          "low": 57.93,
+          "close": 57.98,
+          "volume": 40016300
         }
       ]
     },
@@ -103429,48 +103618,12 @@
       "symbol": "NET",
       "currency": "USD",
       "exchangeName": "NYQ",
-      "regularMarketPrice": 296.79,
-      "previousClose": 99.37,
-      "barsCount": 500,
-      "firstDate": "2024-11-29",
-      "lastDate": "2026-11-27",
+      "regularMarketPrice": 384.01,
+      "previousClose": 110.72,
+      "barsCount": 501,
+      "firstDate": "2024-12-05",
+      "lastDate": "2026-12-04",
       "bars": [
-        {
-          "date": "2024-11-29",
-          "timestamp": 1732890600,
-          "open": 99.56,
-          "high": 101.14,
-          "low": 98.89,
-          "close": 99.83,
-          "volume": 1042400
-        },
-        {
-          "date": "2024-12-02",
-          "timestamp": 1733149800,
-          "open": 106.03,
-          "high": 108.617,
-          "low": 104.61,
-          "close": 105.05,
-          "volume": 4588400
-        },
-        {
-          "date": "2024-12-03",
-          "timestamp": 1733236200,
-          "open": 103.37,
-          "high": 105.889,
-          "low": 103.21,
-          "close": 104.91,
-          "volume": 1699400
-        },
-        {
-          "date": "2024-12-04",
-          "timestamp": 1733322600,
-          "open": 107,
-          "high": 110.85,
-          "low": 106.94,
-          "close": 110.72,
-          "volume": 4434100
-        },
         {
           "date": "2024-12-05",
           "timestamp": 1733409000,
@@ -107934,6 +108087,51 @@
           "low": 282,
           "close": 296.79,
           "volume": 1548100
+        },
+        {
+          "date": "2026-11-30",
+          "timestamp": 1796049000,
+          "open": 309.69,
+          "high": 331.91,
+          "low": 303.99,
+          "close": 331.75,
+          "volume": 6610700
+        },
+        {
+          "date": "2026-12-01",
+          "timestamp": 1796135400,
+          "open": 323.62,
+          "high": 338.066,
+          "low": 323.62,
+          "close": 332.5,
+          "volume": 3610600
+        },
+        {
+          "date": "2026-12-02",
+          "timestamp": 1796221800,
+          "open": 330.8,
+          "high": 332.48,
+          "low": 320.7,
+          "close": 329.98,
+          "volume": 2671400
+        },
+        {
+          "date": "2026-12-03",
+          "timestamp": 1796308200,
+          "open": 368,
+          "high": 389,
+          "low": 363.09,
+          "close": 373.65,
+          "volume": 9933300
+        },
+        {
+          "date": "2026-12-04",
+          "timestamp": 1796394600,
+          "open": 368.75,
+          "high": 385.85,
+          "low": 362.87,
+          "close": 384.01,
+          "volume": 6242700
         }
       ]
     },
@@ -107941,48 +108139,12 @@
       "symbol": "COIN",
       "currency": "USD",
       "exchangeName": "NMS",
-      "regularMarketPrice": 107.04,
-      "previousClose": 310.98,
-      "barsCount": 500,
-      "firstDate": "2024-11-29",
-      "lastDate": "2026-11-27",
+      "regularMarketPrice": 91.32,
+      "previousClose": 330.94,
+      "barsCount": 501,
+      "firstDate": "2024-12-05",
+      "lastDate": "2026-12-04",
       "bars": [
-        {
-          "date": "2024-11-29",
-          "timestamp": 1732890600,
-          "open": 311.95,
-          "high": 316.3,
-          "low": 295.81,
-          "close": 296.2,
-          "volume": 9550200
-        },
-        {
-          "date": "2024-12-02",
-          "timestamp": 1733149800,
-          "open": 302.03,
-          "high": 311.47,
-          "low": 299.5,
-          "close": 302.4,
-          "volume": 11221100
-        },
-        {
-          "date": "2024-12-03",
-          "timestamp": 1733236200,
-          "open": 296.78,
-          "high": 314.43,
-          "low": 296.65,
-          "close": 309.35,
-          "volume": 10069300
-        },
-        {
-          "date": "2024-12-04",
-          "timestamp": 1733322600,
-          "open": 312,
-          "high": 332,
-          "low": 309.12,
-          "close": 330.94,
-          "volume": 15798000
-        },
         {
           "date": "2024-12-05",
           "timestamp": 1733409000,
@@ -112446,6 +112608,51 @@
           "low": 104.42,
           "close": 107.04,
           "volume": 5162500
+        },
+        {
+          "date": "2026-11-30",
+          "timestamp": 1796049000,
+          "open": 106,
+          "high": 108.85,
+          "low": 102.93,
+          "close": 103.91,
+          "volume": 10351000
+        },
+        {
+          "date": "2026-12-01",
+          "timestamp": 1796135400,
+          "open": 110.95,
+          "high": 113.62,
+          "low": 109.29,
+          "close": 109.59,
+          "volume": 8951000
+        },
+        {
+          "date": "2026-12-02",
+          "timestamp": 1796221800,
+          "open": 107.55,
+          "high": 110.99,
+          "low": 106.82,
+          "close": 108.1,
+          "volume": 6275300
+        },
+        {
+          "date": "2026-12-03",
+          "timestamp": 1796308200,
+          "open": 97.95,
+          "high": 101.69,
+          "low": 95.43,
+          "close": 97.38,
+          "volume": 25124200
+        },
+        {
+          "date": "2026-12-04",
+          "timestamp": 1796394600,
+          "open": 95.4,
+          "high": 98.08,
+          "low": 90.67,
+          "close": 91.32,
+          "volume": 15640800
         }
       ]
     },
@@ -112453,48 +112660,12 @@
       "symbol": "VOO",
       "currency": "USD",
       "exchangeName": "PCX",
-      "regularMarketPrice": 669.79,
-      "previousClose": 550.55,
-      "barsCount": 500,
-      "firstDate": "2024-11-29",
-      "lastDate": "2026-11-27",
+      "regularMarketPrice": 669.37,
+      "previousClose": 558.64,
+      "barsCount": 501,
+      "firstDate": "2024-12-05",
+      "lastDate": "2026-12-04",
       "bars": [
-        {
-          "date": "2024-11-29",
-          "timestamp": 1732890600,
-          "open": 551.29,
-          "high": 554.7,
-          "low": 551.07,
-          "close": 553.45,
-          "volume": 3988700
-        },
-        {
-          "date": "2024-12-02",
-          "timestamp": 1733149800,
-          "open": 554.36,
-          "high": 555.57,
-          "low": 553.89,
-          "close": 555.01,
-          "volume": 5441000
-        },
-        {
-          "date": "2024-12-03",
-          "timestamp": 1733236200,
-          "open": 554.8,
-          "high": 555.43,
-          "low": 553.79,
-          "close": 555.14,
-          "volume": 4202900
-        },
-        {
-          "date": "2024-12-04",
-          "timestamp": 1733322600,
-          "open": 556.83,
-          "high": 558.88,
-          "low": 556.17,
-          "close": 558.64,
-          "volume": 5490300
-        },
         {
           "date": "2024-12-05",
           "timestamp": 1733409000,
@@ -116958,6 +117129,51 @@
           "low": 661.53,
           "close": 669.79,
           "volume": 5002400
+        },
+        {
+          "date": "2026-11-30",
+          "timestamp": 1796049000,
+          "open": 672.8,
+          "high": 676.3,
+          "low": 669.93,
+          "close": 672.84,
+          "volume": 9554600
+        },
+        {
+          "date": "2026-12-01",
+          "timestamp": 1796135400,
+          "open": 676.18,
+          "high": 680.45,
+          "low": 674.2,
+          "close": 679.33,
+          "volume": 14150000
+        },
+        {
+          "date": "2026-12-02",
+          "timestamp": 1796221800,
+          "open": 678.33,
+          "high": 681.44,
+          "low": 677.29,
+          "close": 679.17,
+          "volume": 18074200
+        },
+        {
+          "date": "2026-12-03",
+          "timestamp": 1796308200,
+          "open": 673.89,
+          "high": 680.91,
+          "low": 673.84,
+          "close": 679.48,
+          "volume": 6071100
+        },
+        {
+          "date": "2026-12-04",
+          "timestamp": 1796394600,
+          "open": 674.89,
+          "high": 676.71,
+          "low": 667.06,
+          "close": 669.37,
+          "volume": 6966800
         }
       ]
     },
@@ -116965,48 +117181,12 @@
       "symbol": "GOOG",
       "currency": "USD",
       "exchangeName": "NMS",
-      "regularMarketPrice": 272.44,
-      "previousClose": 170.82,
-      "barsCount": 500,
-      "firstDate": "2024-11-29",
-      "lastDate": "2026-11-27",
+      "regularMarketPrice": 281.75,
+      "previousClose": 176.09,
+      "barsCount": 501,
+      "firstDate": "2024-12-05",
+      "lastDate": "2026-12-04",
       "bars": [
-        {
-          "date": "2024-11-29",
-          "timestamp": 1732890600,
-          "open": 170.06,
-          "high": 170.87,
-          "low": 168.75,
-          "close": 170.49,
-          "volume": 9250700
-        },
-        {
-          "date": "2024-12-02",
-          "timestamp": 1733149800,
-          "open": 170.32,
-          "high": 173.6,
-          "low": 170.27,
-          "close": 172.98,
-          "volume": 16593400
-        },
-        {
-          "date": "2024-12-03",
-          "timestamp": 1733236200,
-          "open": 173.12,
-          "high": 174.32,
-          "low": 172.51,
-          "close": 173.02,
-          "volume": 15721500
-        },
-        {
-          "date": "2024-12-04",
-          "timestamp": 1733322600,
-          "open": 172.78,
-          "high": 176.43,
-          "low": 172.75,
-          "close": 176.09,
-          "volume": 18239800
-        },
         {
           "date": "2024-12-05",
           "timestamp": 1733409000,
@@ -121470,6 +121650,51 @@
           "low": 268.2,
           "close": 272.44,
           "volume": 14018400
+        },
+        {
+          "date": "2026-11-30",
+          "timestamp": 1796049000,
+          "open": 275.95,
+          "high": 292.46,
+          "low": 275.95,
+          "close": 291.78,
+          "volume": 44755600
+        },
+        {
+          "date": "2026-12-01",
+          "timestamp": 1796135400,
+          "open": 291.77,
+          "high": 298.15,
+          "low": 291.25,
+          "close": 296.6,
+          "volume": 30496200
+        },
+        {
+          "date": "2026-12-02",
+          "timestamp": 1796221800,
+          "open": 295.32,
+          "high": 296.38,
+          "low": 287.55,
+          "close": 288.49,
+          "volume": 20889200
+        },
+        {
+          "date": "2026-12-03",
+          "timestamp": 1796308200,
+          "open": 286.81,
+          "high": 288.75,
+          "low": 285.41,
+          "close": 287.74,
+          "volume": 14607800
+        },
+        {
+          "date": "2026-12-04",
+          "timestamp": 1796394600,
+          "open": 285.68,
+          "high": 290.54,
+          "low": 279.71,
+          "close": 281.75,
+          "volume": 19674100
         }
       ]
     },
@@ -121477,48 +121702,12 @@
       "symbol": "TSLL",
       "currency": "USD",
       "exchangeName": "NGM",
-      "regularMarketPrice": 10.64,
-      "previousClose": 19.92,
-      "barsCount": 500,
-      "firstDate": "2024-11-29",
-      "lastDate": "2026-11-27",
+      "regularMarketPrice": 11.13,
+      "previousClose": 22.9,
+      "barsCount": 501,
+      "firstDate": "2024-12-05",
+      "lastDate": "2026-12-04",
       "bars": [
-        {
-          "date": "2024-11-29",
-          "timestamp": 1732890600,
-          "open": 20.29,
-          "high": 21.385,
-          "low": 20.13,
-          "close": 21.36,
-          "volume": 23420900
-        },
-        {
-          "date": "2024-12-02",
-          "timestamp": 1733149800,
-          "open": 22.28,
-          "high": 23.205,
-          "low": 22.11,
-          "close": 22.83,
-          "volume": 55153800
-        },
-        {
-          "date": "2024-12-03",
-          "timestamp": 1733236200,
-          "open": 22.13,
-          "high": 22.65,
-          "low": 21.699,
-          "close": 22.11,
-          "volume": 34753500
-        },
-        {
-          "date": "2024-12-04",
-          "timestamp": 1733322600,
-          "open": 22.32,
-          "high": 22.94,
-          "low": 21.75,
-          "close": 22.9,
-          "volume": 31752200
-        },
         {
           "date": "2024-12-05",
           "timestamp": 1733409000,
@@ -125982,6 +126171,51 @@
           "low": 9.84,
           "close": 10.64,
           "volume": 30771600
+        },
+        {
+          "date": "2026-11-30",
+          "timestamp": 1796049000,
+          "open": 11.41,
+          "high": 11.51,
+          "low": 10.83,
+          "close": 11.31,
+          "volume": 49355900
+        },
+        {
+          "date": "2026-12-01",
+          "timestamp": 1796135400,
+          "open": 11.57,
+          "high": 11.99,
+          "low": 11.3,
+          "close": 11.93,
+          "volume": 44068900
+        },
+        {
+          "date": "2026-12-02",
+          "timestamp": 1796221800,
+          "open": 11.68,
+          "high": 12.11,
+          "low": 11.42,
+          "close": 11.92,
+          "volume": 28697700
+        },
+        {
+          "date": "2026-12-03",
+          "timestamp": 1796308200,
+          "open": 11.675,
+          "high": 12.26,
+          "low": 11.56,
+          "close": 11.93,
+          "volume": 32296300
+        },
+        {
+          "date": "2026-12-04",
+          "timestamp": 1796394600,
+          "open": 11.68,
+          "high": 11.92,
+          "low": 11.01,
+          "close": 11.13,
+          "volume": 31473300
         }
       ]
     },
@@ -125989,11 +126223,11 @@
       "symbol": "DRAM",
       "currency": "USD",
       "exchangeName": "BTS",
-      "regularMarketPrice": 37.57,
+      "regularMarketPrice": 42.23,
       "previousClose": 27,
-      "barsCount": 166,
+      "barsCount": 171,
       "firstDate": "2026-04-02",
-      "lastDate": "2026-11-27",
+      "lastDate": "2026-12-04",
       "bars": [
         {
           "date": "2026-04-02",
@@ -127488,6 +127722,51 @@
           "low": 35.89,
           "close": 37.57,
           "volume": 31428700
+        },
+        {
+          "date": "2026-11-30",
+          "timestamp": 1796049000,
+          "open": 40.22,
+          "high": 42,
+          "low": 39.95,
+          "close": 40.93,
+          "volume": 47033400
+        },
+        {
+          "date": "2026-12-01",
+          "timestamp": 1796135400,
+          "open": 41.76,
+          "high": 42.95,
+          "low": 40.86,
+          "close": 42.88,
+          "volume": 31822400
+        },
+        {
+          "date": "2026-12-02",
+          "timestamp": 1796221800,
+          "open": 41.81,
+          "high": 43.5,
+          "low": 41.76,
+          "close": 41.96,
+          "volume": 33807900
+        },
+        {
+          "date": "2026-12-03",
+          "timestamp": 1796308200,
+          "open": 42.97,
+          "high": 44.9,
+          "low": 42.91,
+          "close": 44.57,
+          "volume": 43853500
+        },
+        {
+          "date": "2026-12-04",
+          "timestamp": 1796394600,
+          "open": 41.73,
+          "high": 42.87,
+          "low": 41.34,
+          "close": 42.23,
+          "volume": 44760000
         }
       ]
     }
