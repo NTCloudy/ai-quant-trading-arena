@@ -195,3 +195,22 @@ test('my portfolio mode: starts from real holdings plus optional cash; no extra 
     }
   }
 });
+
+test('23-hour trading: the still-forming daily bar of an equity is dropped; crypto untouched', async () => {
+  const { completedBarsOnly, lastCompletedTradeDate } = await import('../src/session.mjs');
+  const bars = [{ date: '2026-12-04' }, { date: '2026-12-07' }];
+  // Sunday 22:00 ET (overnight session booked on Monday 12-07): Monday bar not complete.
+  const sunNight = new Date('2026-12-07T03:00:00Z');
+  assert.equal(lastCompletedTradeDate(sunNight), '2026-12-06');  // no bar exists for Sunday itself
+  assert.deepEqual(completedBarsOnly(bars, 'NVDA', 'NVDA', sunNight).map((b) => b.date), ['2026-12-04']);
+  // Monday 10:00 ET: still forming.
+  assert.deepEqual(completedBarsOnly(bars, 'NVDA', 'NVDA', new Date('2026-12-07T15:00:00Z')).map((b) => b.date),
+    ['2026-12-04']);
+  // Monday 16:30 ET: core session closed -> kept.
+  assert.equal(completedBarsOnly(bars, 'NVDA', 'NVDA', new Date('2026-12-07T21:30:00Z')).length, 2);
+  // Crypto and futures-style symbols are not filtered.
+  assert.equal(completedBarsOnly(bars, 'BTC-USD', 'BTC-USD', sunNight).length, 2);
+  assert.equal(completedBarsOnly(bars, 'XAUUSD', 'GC=F', sunNight).length, 2);
+  // Array rows (broad snapshot format).
+  assert.equal(completedBarsOnly([['2026-12-04'], ['2026-12-07']], 'AMD', 'AMD', sunNight).length, 1);
+});

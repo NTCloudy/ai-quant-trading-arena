@@ -6,6 +6,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { BROAD_LIST, BROAD_MIN_TURNOVER } from '../src/broad.mjs';
 import { ASSET_UNIVERSE } from '../src/universe.mjs';
+import { completedBarsOnly } from '../src/session.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const OUT = path.join(ROOT, 'data', 'broad-snapshot.json');
@@ -34,7 +35,8 @@ async function fetchBars(yahooSymbol, attempt = 0) {
     const d = new Date(t * 1000).toISOString().slice(0, 10);
     byDate.set(d, [d, +o.toFixed(4), +h.toFixed(4), +l.toFixed(4), +c.toFixed(4), Math.round(q.volume?.[i] || 0)]);
   });
-  return [...byDate.values()].sort((a, b) => (a[0] < b[0] ? -1 : 1));
+  // 23-hour US trading (2026-12-06): keep completed daily bars only (see src/session.mjs).
+  return completedBarsOnly([...byDate.values()].sort((a, b) => (a[0] < b[0] ? -1 : 1)), yahooSymbol);
 }
 
 function median(xs) {

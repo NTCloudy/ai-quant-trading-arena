@@ -3,6 +3,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { ASSET_UNIVERSE, ALL_SYNC_ASSETS } from '../src/universe.mjs';
 import { runArenaSimulation } from '../src/simulator.mjs';
+import { completedBarsOnly } from '../src/session.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT_DIR = path.resolve(__dirname, '..');
@@ -65,13 +66,15 @@ async function fetchYahooSymbolBars(symbol, yahooSymbol = symbol, range = '2y', 
     });
   }
 
-  const bars = Array.from(byDate.values()).sort((a, b) => a.date.localeCompare(b.date));
+  // 23-hour US trading (2026-12-06): keep completed daily bars only (see src/session.mjs).
+  const bars = completedBarsOnly(Array.from(byDate.values()).sort((a, b) => a.date.localeCompare(b.date)), symbol,
+    yahooSymbol);
 
   return {
     symbol,
     currency: meta.currency || 'USD',
     exchangeName: meta.exchangeName || 'US',
-    regularMarketPrice: Number((meta.regularMarketPrice || bars.at(-1)?.close || 0).toFixed(4)),
+    regularMarketPrice: Number((bars.at(-1)?.close || meta.regularMarketPrice || 0).toFixed(4)),
     previousClose: Number((meta.chartPreviousClose || bars.at(-2)?.close || 0).toFixed(4)),
     barsCount: bars.length,
     firstDate: bars[0]?.date || null,
