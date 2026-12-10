@@ -1,5 +1,41 @@
 [
   {
+    "syncedAt": "2026-12-10T09:49:58.351Z",
+    "marketDate": "2026-12-09",
+    "trigger": "schedule",
+    "runNumber": 66,
+    "spyClose": 724.75,
+    "btcClose": 47897.2188,
+    "nvdaClose": 132.82,
+    "benchmark1MReturnPct": -3.71,
+    "leader1M": {
+      "id": "sigma-reversion",
+      "nameZh": "Sigma 波段抄底型 AI",
+      "returnPct": -3.63,
+      "equity": 96370.01
+    },
+    "traders1M": {
+      "alpha-momentum": {
+        "returnPct": -4.45,
+        "equity": 95551.91,
+        "openPositions": []
+      },
+      "sigma-reversion": {
+        "returnPct": -3.63,
+        "equity": 96370.01,
+        "openPositions": [
+          "AAPL",
+          "AMZN"
+        ]
+      },
+      "titan-multifactor": {
+        "returnPct": -3.68,
+        "equity": 96323.66,
+        "openPositions": []
+      }
+    }
+  },
+  {
     "syncedAt": "2026-12-09T05:58:03.443Z",
     "marketDate": "2026-12-08",
     "trigger": "schedule",
