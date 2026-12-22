@@ -1,11 +1,11 @@
 [
   {
-    "syncedAt": "2026-12-21T21:29:58.541Z",
+    "syncedAt": "2026-12-22T02:47:13.587Z",
     "marketDate": "2026-12-21",
     "trigger": "schedule",
-    "runNumber": 75,
+    "runNumber": 76,
     "spyClose": 731.48,
-    "btcClose": 44778.3086,
+    "btcClose": 45493.3398,
     "nvdaClose": 141.44,
     "benchmark1MReturnPct": 2.18,
     "leader1M": {
