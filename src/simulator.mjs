@@ -154,8 +154,11 @@ export function runArenaSimulation(rawMarketData, options = {}) {
 
   const { enrichedBySymbol, barBySymbolAndDate } = prepareEnrichedUniverse(rawMarketData);
   // My Portfolio mode: every AI starts from the owner's real holdings (plus optional initialCash).
+  // Core symbols in options.lockedSymbols (e.g. VOO, QQQ) stay untouched as long-term core and are excluded
+  // from satellite AI trading and satellite P&L comparison (see DECISIONS.md §3).
+  const lockedSet = new Set(Array.isArray(options.lockedSymbols) ? options.lockedSymbols : []);
   const initialHoldings = (options.initialHoldings || []).filter(
-    (h) => enrichedBySymbol[h.symbol]?.length
+    (h) => enrichedBySymbol[h.symbol]?.length && !lockedSet.has(h.symbol)
   );
   const portfolioMode = initialHoldings.length > 0;
   // Optional starting cash in My Portfolio mode (e.g. proceeds of the owner's recent sells); each AI may use it
@@ -163,25 +166,35 @@ export function runArenaSimulation(rawMarketData, options = {}) {
   const initialCash = portfolioMode ? Math.max(0, Number(options.initialCash) || 0) : 0;
 
   // Determine eligible tradeable symbols
-  let eligibleAssets = ASSET_UNIVERSE.filter((asset) => {
-    if (!enrichedBySymbol[asset.symbol] || enrichedBySymbol[asset.symbol].length === 0) {
-      return false;
-    }
-    if (enabledSet && !enabledSet.has(asset.symbol)) {
-      return false;
-    }
-    if (marketFilter === 'us-stock') {
-      return (
-        asset.category === 'us-stock' ||
-        asset.category === 'us-etf' ||
-        asset.category === 'commodity'
-      );
-    }
-    if (marketFilter === 'crypto') {
-      return asset.category === 'crypto';
-    }
-    return true;
-  });
+  let eligibleAssets;
+  if (Array.isArray(options.universeSymbols) && options.universeSymbols.length > 0) {
+    eligibleAssets = options.universeSymbols
+      .filter((sym) => enrichedBySymbol[sym]?.length > 0 && !lockedSet.has(sym))
+      .map((sym) => getAssetMeta(sym));
+  } else {
+    eligibleAssets = ASSET_UNIVERSE.filter((asset) => {
+      if (!enrichedBySymbol[asset.symbol] || enrichedBySymbol[asset.symbol].length === 0) {
+        return false;
+      }
+      if (lockedSet.has(asset.symbol)) {
+        return false;
+      }
+      if (enabledSet && !enabledSet.has(asset.symbol)) {
+        return false;
+      }
+      if (marketFilter === 'us-stock') {
+        return (
+          asset.category === 'us-stock' ||
+          asset.category === 'us-etf' ||
+          asset.category === 'commodity'
+        );
+      }
+      if (marketFilter === 'crypto') {
+        return asset.category === 'crypto';
+      }
+      return true;
+    });
+  }
 
   if (portfolioMode) {
     for (const h of initialHoldings) {
@@ -191,9 +204,9 @@ export function runArenaSimulation(rawMarketData, options = {}) {
     }
   }
 
-  if (broad && !isCustomSubset && (marketFilter === 'all' || !marketFilter)) {
+  if (broad && !isCustomSubset && !(Array.isArray(options.universeSymbols) && options.universeSymbols.length > 0) && (marketFilter === 'all' || !marketFilter)) {
     for (const a of broad.assets) {
-      if (!eligibleAssets.some((x) => x.symbol === a.symbol)) eligibleAssets.push(a);
+      if (!lockedSet.has(a.symbol) && !eligibleAssets.some((x) => x.symbol === a.symbol)) eligibleAssets.push(a);
     }
   }
 
@@ -293,7 +306,9 @@ export function runArenaSimulation(rawMarketData, options = {}) {
     strategySummaryZh: '你目前的持倉一股都不動，作為三位 AI 操作的比較基準。',
     strategySummaryEn: 'Your current holdings untouched, as the baseline for the three AIs.'
   };
-  const traders = portfolioMode ? [...AI_TRADERS, HOLD_TRADER] : AI_TRADERS;
+  const extraTraders = Array.isArray(options.extraTraders) ? options.extraTraders : [];
+  const baseTraders = [...AI_TRADERS, ...extraTraders];
+  const traders = portfolioMode ? [...baseTraders, HOLD_TRADER] : baseTraders;
 
   const traderResults = traders.map((trader) => {
     let cash = portfolioMode ? initialCash : initialCapital;

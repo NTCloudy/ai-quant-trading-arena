@@ -1,0 +1,555 @@
+{
+  "generatedAt": "2026-12-23T04:09:31.377Z",
+  "decisionsRef": "DECISIONS.md §2",
+  "suites": {
+    "etfPool": {
+      "name": "ETF Pool (17)",
+      "symbols": [
+        "SPY",
+        "QQQ",
+        "IWM",
+        "DIA",
+        "XLK",
+        "XLF",
+        "XLV",
+        "XLE",
+        "XLI",
+        "XLY",
+        "XLP",
+        "XLU",
+        "XLB",
+        "XLC",
+        "XLRE",
+        "TLT",
+        "GLD"
+      ],
+      "positiveYears": {
+        "sigma-reversion-orig": 4,
+        "sigma-reversion": 4,
+        "alpha-momentum": 5,
+        "titan-multifactor": 3
+      },
+      "periods": {
+        "2021": {
+          "startDate": "2021-01-04",
+          "endDate": "2021-12-31",
+          "spy": {
+            "returnPct": 27.04,
+            "maxDrawdownPct": 5.42
+          },
+          "equalWeight": {
+            "returnPct": 23.21,
+            "maxDrawdownPct": 4.83
+          },
+          "traders": {
+            "sigma-reversion-orig": {
+              "returnPct": 16.13,
+              "maxDrawdownPct": 8.18,
+              "sharpeRatio": 1.26
+            },
+            "sigma-reversion": {
+              "returnPct": 15.56,
+              "maxDrawdownPct": 8.17,
+              "sharpeRatio": 1.24
+            },
+            "alpha-momentum": {
+              "returnPct": 2.35,
+              "maxDrawdownPct": 7.41,
+              "sharpeRatio": 0.3
+            },
+            "titan-multifactor": {
+              "returnPct": -3.56,
+              "maxDrawdownPct": 9.48,
+              "sharpeRatio": -0.31
+            }
+          }
+        },
+        "2022": {
+          "startDate": "2022-01-03",
+          "endDate": "2022-12-30",
+          "spy": {
+            "returnPct": -19.48,
+            "maxDrawdownPct": 25.36
+          },
+          "equalWeight": {
+            "returnPct": -13.93,
+            "maxDrawdownPct": 21.07
+          },
+          "traders": {
+            "titan-multifactor": {
+              "returnPct": -11.08,
+              "maxDrawdownPct": 15.18,
+              "sharpeRatio": -1.14
+            },
+            "alpha-momentum": {
+              "returnPct": -11.93,
+              "maxDrawdownPct": 14.67,
+              "sharpeRatio": -1.23
+            },
+            "sigma-reversion": {
+              "returnPct": -20.73,
+              "maxDrawdownPct": 21.51,
+              "sharpeRatio": -2.61
+            },
+            "sigma-reversion-orig": {
+              "returnPct": -26.56,
+              "maxDrawdownPct": 27.29,
+              "sharpeRatio": -2.76
+            }
+          }
+        },
+        "2023": {
+          "startDate": "2023-01-03",
+          "endDate": "2023-12-29",
+          "spy": {
+            "returnPct": 24.29,
+            "maxDrawdownPct": 10.29
+          },
+          "equalWeight": {
+            "returnPct": 17.28,
+            "maxDrawdownPct": 10.6
+          },
+          "traders": {
+            "titan-multifactor": {
+              "returnPct": 18.95,
+              "maxDrawdownPct": 4.74,
+              "sharpeRatio": 2.04
+            },
+            "alpha-momentum": {
+              "returnPct": 15.97,
+              "maxDrawdownPct": 6.92,
+              "sharpeRatio": 1.67
+            },
+            "sigma-reversion": {
+              "returnPct": 2.71,
+              "maxDrawdownPct": 8.96,
+              "sharpeRatio": 0.37
+            },
+            "sigma-reversion-orig": {
+              "returnPct": 1.08,
+              "maxDrawdownPct": 10.67,
+              "sharpeRatio": 0.16
+            }
+          }
+        },
+        "2024": {
+          "startDate": "2024-01-02",
+          "endDate": "2024-12-31",
+          "spy": {
+            "returnPct": 23.3,
+            "maxDrawdownPct": 8.41
+          },
+          "equalWeight": {
+            "returnPct": 14.4,
+            "maxDrawdownPct": 5.43
+          },
+          "traders": {
+            "alpha-momentum": {
+              "returnPct": 13.34,
+              "maxDrawdownPct": 5.44,
+              "sharpeRatio": 1.4
+            },
+            "sigma-reversion-orig": {
+              "returnPct": 8.89,
+              "maxDrawdownPct": 5.58,
+              "sharpeRatio": 0.87
+            },
+            "sigma-reversion": {
+              "returnPct": 6.29,
+              "maxDrawdownPct": 5.49,
+              "sharpeRatio": 0.65
+            },
+            "titan-multifactor": {
+              "returnPct": 0.02,
+              "maxDrawdownPct": 9.09,
+              "sharpeRatio": 0.05
+            }
+          }
+        },
+        "2025": {
+          "startDate": "2025-01-02",
+          "endDate": "2025-12-31",
+          "spy": {
+            "returnPct": 16.35,
+            "maxDrawdownPct": 19
+          },
+          "equalWeight": {
+            "returnPct": 14.32,
+            "maxDrawdownPct": 14.53
+          },
+          "traders": {
+            "titan-multifactor": {
+              "returnPct": 15.61,
+              "maxDrawdownPct": 3.66,
+              "sharpeRatio": 1.79
+            },
+            "alpha-momentum": {
+              "returnPct": 9.45,
+              "maxDrawdownPct": 3.37,
+              "sharpeRatio": 1.28
+            },
+            "sigma-reversion": {
+              "returnPct": 8.56,
+              "maxDrawdownPct": 6.76,
+              "sharpeRatio": 0.98
+            },
+            "sigma-reversion-orig": {
+              "returnPct": 7.94,
+              "maxDrawdownPct": 9.36,
+              "sharpeRatio": 0.74
+            }
+          }
+        },
+        "2026": {
+          "startDate": "2026-01-02",
+          "endDate": "2026-12-21",
+          "spy": {
+            "returnPct": 7.27,
+            "maxDrawdownPct": 11.62
+          },
+          "equalWeight": {
+            "returnPct": 5.7,
+            "maxDrawdownPct": 8.7
+          },
+          "traders": {
+            "alpha-momentum": {
+              "returnPct": 0.68,
+              "maxDrawdownPct": 7.36,
+              "sharpeRatio": 0.12
+            },
+            "titan-multifactor": {
+              "returnPct": -0.17,
+              "maxDrawdownPct": 10.38,
+              "sharpeRatio": 0.03
+            },
+            "sigma-reversion": {
+              "returnPct": -10.32,
+              "maxDrawdownPct": 12.48,
+              "sharpeRatio": -1.04
+            },
+            "sigma-reversion-orig": {
+              "returnPct": -15.88,
+              "maxDrawdownPct": 19.11,
+              "sharpeRatio": -1.49
+            }
+          }
+        },
+        "full_6y": {
+          "startDate": "2021-01-04",
+          "endDate": "2026-12-21",
+          "spy": {
+            "returnPct": 95.65,
+            "maxDrawdownPct": 25.36
+          },
+          "equalWeight": {
+            "returnPct": 72.19,
+            "maxDrawdownPct": 20.84
+          },
+          "traders": {
+            "alpha-momentum": {
+              "returnPct": 30.17,
+              "maxDrawdownPct": 19.69,
+              "sharpeRatio": 0.53
+            },
+            "titan-multifactor": {
+              "returnPct": 20.85,
+              "maxDrawdownPct": 18.18,
+              "sharpeRatio": 0.39
+            },
+            "sigma-reversion": {
+              "returnPct": -6.04,
+              "maxDrawdownPct": 27.16,
+              "sharpeRatio": -0.05
+            },
+            "sigma-reversion-orig": {
+              "returnPct": -13.25,
+              "maxDrawdownPct": 31.64,
+              "sharpeRatio": -0.16
+            }
+          }
+        }
+      }
+    },
+    "top30_2021": {
+      "name": "2021 Top-30 Fixed List (30)",
+      "symbols": [
+        "AAPL",
+        "MSFT",
+        "AMZN",
+        "GOOGL",
+        "META",
+        "TSLA",
+        "BRK-B",
+        "JPM",
+        "JNJ",
+        "V",
+        "WMT",
+        "PG",
+        "MA",
+        "UNH",
+        "HD",
+        "NVDA",
+        "DIS",
+        "PYPL",
+        "ADBE",
+        "NFLX",
+        "CMCSA",
+        "VZ",
+        "INTC",
+        "CRM",
+        "PFE",
+        "KO",
+        "CSCO",
+        "PEP",
+        "ABT",
+        "XOM"
+      ],
+      "positiveYears": {
+        "alpha-momentum": 3,
+        "titan-multifactor": 4,
+        "sigma-reversion": 3,
+        "sigma-reversion-orig": 3
+      },
+      "periods": {
+        "2021": {
+          "startDate": "2021-01-04",
+          "endDate": "2021-12-31",
+          "spy": {
+            "returnPct": 27.04,
+            "maxDrawdownPct": 5.42
+          },
+          "equalWeight": {
+            "returnPct": 25.52,
+            "maxDrawdownPct": 5.8
+          },
+          "traders": {
+            "alpha-momentum": {
+              "returnPct": 29.47,
+              "maxDrawdownPct": 6.61,
+              "sharpeRatio": 1.81
+            },
+            "titan-multifactor": {
+              "returnPct": 18.53,
+              "maxDrawdownPct": 7.6,
+              "sharpeRatio": 1.18
+            },
+            "sigma-reversion": {
+              "returnPct": 11.74,
+              "maxDrawdownPct": 10.72,
+              "sharpeRatio": 0.79
+            },
+            "sigma-reversion-orig": {
+              "returnPct": 11.24,
+              "maxDrawdownPct": 9.87,
+              "sharpeRatio": 0.76
+            }
+          }
+        },
+        "2022": {
+          "startDate": "2022-01-03",
+          "endDate": "2022-12-30",
+          "spy": {
+            "returnPct": -19.48,
+            "maxDrawdownPct": 25.36
+          },
+          "equalWeight": {
+            "returnPct": -23.51,
+            "maxDrawdownPct": 29.5
+          },
+          "traders": {
+            "titan-multifactor": {
+              "returnPct": -7.52,
+              "maxDrawdownPct": 10.19,
+              "sharpeRatio": -0.6
+            },
+            "alpha-momentum": {
+              "returnPct": -10.93,
+              "maxDrawdownPct": 13.62,
+              "sharpeRatio": -0.82
+            },
+            "sigma-reversion": {
+              "returnPct": -15.12,
+              "maxDrawdownPct": 16.48,
+              "sharpeRatio": -1.46
+            },
+            "sigma-reversion-orig": {
+              "returnPct": -30.56,
+              "maxDrawdownPct": 31.68,
+              "sharpeRatio": -2.53
+            }
+          }
+        },
+        "2023": {
+          "startDate": "2023-01-03",
+          "endDate": "2023-12-29",
+          "spy": {
+            "returnPct": 24.29,
+            "maxDrawdownPct": 10.29
+          },
+          "equalWeight": {
+            "returnPct": 39,
+            "maxDrawdownPct": 10.02
+          },
+          "traders": {
+            "alpha-momentum": {
+              "returnPct": 26.83,
+              "maxDrawdownPct": 11.31,
+              "sharpeRatio": 1.58
+            },
+            "sigma-reversion": {
+              "returnPct": 15.47,
+              "maxDrawdownPct": 6.11,
+              "sharpeRatio": 1.21
+            },
+            "titan-multifactor": {
+              "returnPct": 11.59,
+              "maxDrawdownPct": 18.12,
+              "sharpeRatio": 0.83
+            },
+            "sigma-reversion-orig": {
+              "returnPct": 10.99,
+              "maxDrawdownPct": 9.34,
+              "sharpeRatio": 0.84
+            }
+          }
+        },
+        "2024": {
+          "startDate": "2024-01-02",
+          "endDate": "2024-12-31",
+          "spy": {
+            "returnPct": 23.3,
+            "maxDrawdownPct": 8.41
+          },
+          "equalWeight": {
+            "returnPct": 24.32,
+            "maxDrawdownPct": 6.9
+          },
+          "traders": {
+            "titan-multifactor": {
+              "returnPct": 16.46,
+              "maxDrawdownPct": 12.64,
+              "sharpeRatio": 1.04
+            },
+            "sigma-reversion": {
+              "returnPct": 15.07,
+              "maxDrawdownPct": 7.78,
+              "sharpeRatio": 1.12
+            },
+            "alpha-momentum": {
+              "returnPct": 10.78,
+              "maxDrawdownPct": 17.86,
+              "sharpeRatio": 0.69
+            },
+            "sigma-reversion-orig": {
+              "returnPct": 10.31,
+              "maxDrawdownPct": 8.25,
+              "sharpeRatio": 0.81
+            }
+          }
+        },
+        "2025": {
+          "startDate": "2025-01-02",
+          "endDate": "2025-12-31",
+          "spy": {
+            "returnPct": 16.35,
+            "maxDrawdownPct": 19
+          },
+          "equalWeight": {
+            "returnPct": 9.65,
+            "maxDrawdownPct": 16.26
+          },
+          "traders": {
+            "sigma-reversion": {
+              "returnPct": -2.09,
+              "maxDrawdownPct": 17.64,
+              "sharpeRatio": -0.11
+            },
+            "sigma-reversion-orig": {
+              "returnPct": -2.93,
+              "maxDrawdownPct": 20.68,
+              "sharpeRatio": -0.14
+            },
+            "titan-multifactor": {
+              "returnPct": -13.82,
+              "maxDrawdownPct": 17.92,
+              "sharpeRatio": -1
+            },
+            "alpha-momentum": {
+              "returnPct": -14.55,
+              "maxDrawdownPct": 19.51,
+              "sharpeRatio": -0.97
+            }
+          }
+        },
+        "2026": {
+          "startDate": "2026-01-02",
+          "endDate": "2026-12-21",
+          "spy": {
+            "returnPct": 7.27,
+            "maxDrawdownPct": 11.62
+          },
+          "equalWeight": {
+            "returnPct": 6.82,
+            "maxDrawdownPct": 8.71
+          },
+          "traders": {
+            "titan-multifactor": {
+              "returnPct": 4.23,
+              "maxDrawdownPct": 10.98,
+              "sharpeRatio": 0.37
+            },
+            "alpha-momentum": {
+              "returnPct": -1.64,
+              "maxDrawdownPct": 10.02,
+              "sharpeRatio": -0.03
+            },
+            "sigma-reversion": {
+              "returnPct": -6.36,
+              "maxDrawdownPct": 12.5,
+              "sharpeRatio": -0.43
+            },
+            "sigma-reversion-orig": {
+              "returnPct": -12.76,
+              "maxDrawdownPct": 17.98,
+              "sharpeRatio": -0.81
+            }
+          }
+        },
+        "full_6y": {
+          "startDate": "2021-01-04",
+          "endDate": "2026-12-21",
+          "spy": {
+            "returnPct": 95.65,
+            "maxDrawdownPct": 25.36
+          },
+          "equalWeight": {
+            "returnPct": 94.51,
+            "maxDrawdownPct": 29.46
+          },
+          "traders": {
+            "alpha-momentum": {
+              "returnPct": 45.41,
+              "maxDrawdownPct": 30.69,
+              "sharpeRatio": 0.48
+            },
+            "titan-multifactor": {
+              "returnPct": 20.82,
+              "maxDrawdownPct": 26.24,
+              "sharpeRatio": 0.29
+            },
+            "sigma-reversion": {
+              "returnPct": 18.55,
+              "maxDrawdownPct": 19.3,
+              "sharpeRatio": 0.28
+            },
+            "sigma-reversion-orig": {
+              "returnPct": -20.6,
+              "maxDrawdownPct": 34.98,
+              "sharpeRatio": -0.2
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -9,7 +9,7 @@ const raw = JSON.parse(fs.readFileSync(new URL('../data/market-snapshot.json', i
 let broadData = null;
 try { broadData = JSON.parse(fs.readFileSync(new URL('../data/broad-snapshot.json', import.meta.url), 'utf8')); } catch {}
 const r = runArenaSimulation(raw, { broadData, tradeFromDate: MY_PORTFOLIO.startDate, initialHoldings: MY_PORTFOLIO.holdings,
-  initialCash: MY_PORTFOLIO.cash });
+  initialCash: MY_PORTFOLIO.cash, lockedSymbols: MY_PORTFOLIO.lockedSymbols });
 const key = kind === 'week' ? weekStart(arg) : arg.slice(0, 7);
 const list = kind === 'week' ? 'weekly' : 'monthly';
 const rows = r.leaderboard.map((t) => {

@@ -72,7 +72,10 @@ export function evaluateTraderSignal(traderId, bar, position, regime = { spyBull
     return evalAlphaMomentum(bar, position, regime);
   }
   if (traderId === 'sigma-reversion') {
-    return evalSigmaReversion(bar, position, regime);
+    return evalSigmaReversion(bar, position, regime, { useRegime: true });
+  }
+  if (traderId === 'sigma-reversion-orig') {
+    return evalSigmaReversion(bar, position, regime, { useRegime: false });
   }
   return evalTitanMultiFactor(bar, position, regime);
 }
@@ -226,7 +229,7 @@ function evalAlphaMomentum(bar, position, regime = { spyBullish: true }) {
 /**
  * Trader 2: Sigma Contrarian AI (Mean-Reversion & Pullback in Secular Uptrend)
  */
-function evalSigmaReversion(bar, position, regime = { spyBullish: true }) {
+function evalSigmaReversion(bar, position, regime = { spyBullish: true }, { useRegime = true } = {}) {
   const {
     close,
     ema8,
@@ -304,7 +307,8 @@ function evalSigmaReversion(bar, position, regime = { spyBullish: true }) {
     };
   }
 
-  // Dip Entry conditions inside healthy uptrend
+  // Dip Entry conditions inside healthy uptrend (gated by SPY bullish regime to match AI_TRADERS spec)
+  const spyOk = !useRegime || regime?.spyBullish !== false;
   let score = 0;
   if (healthyUptrend) score += 36;
   if (roc20 >= 0) score += 10;
@@ -317,7 +321,7 @@ function evalSigmaReversion(bar, position, regime = { spyBullish: true }) {
 
   if (roc5 <= 0.4) score += 10;
 
-  if (healthyUptrend && roc10 >= -5.5 && score >= 70) {
+  if (spyOk && healthyUptrend && roc10 >= -5.5 && score >= 70) {
     const stopLoss = close * (1 + slPct / 100);
     const takeProfit = Math.max(bbUpper * 1.02, close * (1 + tpPct / 100));
     return {

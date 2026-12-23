@@ -300,6 +300,7 @@ function recomputeAndRender(selectChampion = false) {
     tradeFromDate: state.periodDays === 'live' ? LIVE_START : state.periodDays === 'mine' ? MY_PORTFOLIO.startDate : null,
     initialHoldings: state.periodDays === 'mine' ? MY_PORTFOLIO.holdings : null,
     initialCash: state.periodDays === 'mine' ? MY_PORTFOLIO.cash : 0,
+    lockedSymbols: state.periodDays === 'mine' ? MY_PORTFOLIO.lockedSymbols : null,
     initialCapital: state.initialCapital,
     feeRate: state.feeRate,
     marketFilter: state.marketFilter,

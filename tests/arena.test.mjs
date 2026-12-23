@@ -85,8 +85,15 @@ test('Past-Week Operations, Top 5 Promising Forecast, Next Entry Watchlist, Dail
   });
 
   // 1. Recent week operations have explicit AI trader identity and isWithinPastWeek === true
+  // Require > 0 operations when SPY was bullish during the past week; allow 0 only in risk-off weeks.
   assert.ok(Array.isArray(sim.recentWeekOperations));
-  assert.ok(sim.recentWeekOperations.length > 0, 'Should have operations within past 1 week');
+  const spyBars = raw.symbols.SPY.bars;
+  const spyEnriched = enrichBarsWithIndicators(spyBars);
+  const lastWeekSpy = spyEnriched.slice(-5);
+  const hadBullishDay = lastWeekSpy.some((b) => b.close >= b.sma50 * 0.99 && b.sma20 >= b.sma50 * 0.985);
+  if (hadBullishDay) {
+    assert.ok(sim.recentWeekOperations.length > 0, 'Should have operations within a bullish past week');
+  }
   for (const op of sim.recentWeekOperations) {
     assert.equal(op.isWithinPastWeek, true);
     assert.ok(op.traderId);
@@ -213,4 +220,43 @@ test('23-hour trading: the still-forming daily bar of an equity is dropped; cryp
   assert.equal(completedBarsOnly(bars, 'XAUUSD', 'GC=F', sunNight).length, 2);
   // Array rows (broad snapshot format).
   assert.equal(completedBarsOnly([['2026-12-04'], ['2026-12-07']], 'AMD', 'AMD', sunNight).length, 1);
+});
+
+test('Sigma regime filter: blocks dip buys when spyBullish is false, orig control unchanged', async () => {
+  const { evaluateTraderSignal } = await import('../src/traders.mjs');
+  const dipBar = {
+    close: 100, ema8: 99, sma20: 101, sma50: 100, sma50SlopePct: 0.4,
+    rsi14: 40, prevRsi14: 38, bbUpper: 108, bbPercentB: 0.25, zScore20: -1.1,
+    roc5: -1.0, roc10: -2.0, roc20: 3.0, atrPct: 2.5, dailyReturnPct: 0.5,
+  };
+  assert.equal(evaluateTraderSignal('sigma-reversion', dipBar, null, { spyBullish: true }).action, 'BUY');
+  assert.equal(evaluateTraderSignal('sigma-reversion', dipBar, null, { spyBullish: false }).action, 'WAIT');
+  assert.equal(evaluateTraderSignal('sigma-reversion-orig', dipBar, null, { spyBullish: false }).action, 'BUY');
+});
+
+test('lockedSymbols keeps core ETFs (VOO, QQQ) out of satellite AI trading', async () => {
+  const { MY_PORTFOLIO } = await import('../src/universe.mjs');
+  const raw = JSON.parse(await fs.readFile(SNAPSHOT_PATH, 'utf8'));
+  const r = runArenaSimulation(raw, {
+    tradeFromDate: MY_PORTFOLIO.startDate,
+    initialHoldings: MY_PORTFOLIO.holdings,
+    initialCash: MY_PORTFOLIO.cash,
+    lockedSymbols: MY_PORTFOLIO.lockedSymbols,
+  });
+  for (const t of r.leaderboard) {
+    for (const p of t.activePositions) {
+      assert.ok(!MY_PORTFOLIO.lockedSymbols.includes(p.symbol), `${t.trader.id} should not hold locked ${p.symbol}`);
+    }
+    for (const ev of t.orderEvents) {
+      assert.ok(!MY_PORTFOLIO.lockedSymbols.includes(ev.symbol), `${t.trader.id} should not trade locked ${ev.symbol}`);
+    }
+  }
+});
+
+test('all MY_PORTFOLIO.holdings call sites also pass lockedSymbols', async () => {
+  for (const rel of ['public/app.js', 'scripts/report.mjs']) {
+    const txt = await fs.readFile(path.resolve(__dirname, '..', rel), 'utf8');
+    assert.ok(txt.includes('MY_PORTFOLIO.holdings'), `${rel} should reference MY_PORTFOLIO.holdings`);
+    assert.ok(txt.includes('lockedSymbols'), `${rel} must pass lockedSymbols whenever initialHoldings is passed`);
+  }
 });

@@ -350,6 +350,8 @@ export const MY_PORTFOLIO = {
   startDate: '2026-11-17',
   syncedAt: '2026-11-17',
   cash: 21607.6,
+  // 2026-12-23 asset allocation rule (DECISIONS.md §3): lock core index ETFs untouched; AI trades satellite only.
+  lockedSymbols: ['VOO', 'QQQ'],
   holdings: [
     { symbol: 'TSLA', shares: 52, avgCost: 436.214 },
     { symbol: 'VOO', shares: 19.26958, avgCost: 589.15 },
