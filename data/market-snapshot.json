@@ -1,6 +1,6 @@
 {
   "source": "Yahoo Finance Real-Time & Historical OHLCV Feed",
-  "fetchedAt": "2026-12-23T11:57:43.124Z",
+  "fetchedAt": "2026-12-23T12:11:08.400Z",
   "assetsCount": 28,
   "symbols": {
     "NVDA": {
@@ -49639,7 +49639,7 @@
       "symbol": "XAUUSD",
       "currency": "USD",
       "exchangeName": "CMX",
-      "regularMarketPrice": 3618,
+      "regularMarketPrice": 3616.7,
       "previousClose": 2628.2,
       "barsCount": 504,
       "firstDate": "2024-12-23",
@@ -54178,8 +54178,8 @@
           "open": 3616.1001,
           "high": 3628.6001,
           "low": 3596.5,
-          "close": 3618,
-          "volume": 30926
+          "close": 3616.7,
+          "volume": 31494
         }
       ]
     },
@@ -54187,7 +54187,7 @@
       "symbol": "BTC-USD",
       "currency": "USD",
       "exchangeName": "CCC",
-      "regularMarketPrice": 47184.9609,
+      "regularMarketPrice": 47264.1211,
       "previousClose": 94686.24,
       "barsCount": 731,
       "firstDate": "2024-12-23",
@@ -60769,8 +60769,8 @@
           "open": 47973.5117,
           "high": 47973.5117,
           "low": 46731.7383,
-          "close": 47184.9609,
-          "volume": 30514151424
+          "close": 47264.1211,
+          "volume": 30624241664
         }
       ]
     },
@@ -60778,7 +60778,7 @@
       "symbol": "ETH-USD",
       "currency": "USD",
       "exchangeName": "CCC",
-      "regularMarketPrice": 1518.13,
+      "regularMarketPrice": 1521.24,
       "previousClose": 3415.7854,
       "barsCount": 731,
       "firstDate": "2024-12-23",
@@ -67360,8 +67360,8 @@
           "open": 1544.7859,
           "high": 1544.7859,
           "low": 1506.0812,
-          "close": 1518.13,
-          "volume": 11071196160
+          "close": 1521.24,
+          "volume": 11157449728
         }
       ]
     },
