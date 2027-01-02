@@ -1,17 +1,17 @@
 {
   "source": "Yahoo Finance Real-Time & Historical OHLCV Feed",
-  "fetchedAt": "2027-01-01T01:57:51.531Z",
+  "fetchedAt": "2027-01-02T02:04:51.122Z",
   "assetsCount": 28,
   "symbols": {
     "NVDA": {
       "symbol": "NVDA",
       "currency": "USD",
       "exchangeName": "NMS",
-      "regularMarketPrice": 136.67,
+      "regularMarketPrice": 134.85,
       "previousClose": 134.29,
-      "barsCount": 500,
+      "barsCount": 501,
       "firstDate": "2025-01-02",
-      "lastDate": "2026-12-30",
+      "lastDate": "2026-12-31",
       "bars": [
         {
           "date": "2025-01-02",
@@ -4512,6 +4512,15 @@
           "low": 135.24,
           "close": 136.67,
           "volume": 158010000
+        },
+        {
+          "date": "2026-12-31",
+          "timestamp": 1798727400,
+          "open": 135.45,
+          "high": 136.64,
+          "low": 133.91,
+          "close": 134.85,
+          "volume": 140789800
         }
       ]
     },
@@ -4519,11 +4528,11 @@
       "symbol": "AMD",
       "currency": "USD",
       "exchangeName": "NMS",
-      "regularMarketPrice": 473.05,
+      "regularMarketPrice": 466.37,
       "previousClose": 120.79,
-      "barsCount": 500,
+      "barsCount": 501,
       "firstDate": "2025-01-02",
-      "lastDate": "2026-12-30",
+      "lastDate": "2026-12-31",
       "bars": [
         {
           "date": "2025-01-02",
@@ -9024,6 +9033,15 @@
           "low": 469.06,
           "close": 473.05,
           "volume": 13033900
+        },
+        {
+          "date": "2026-12-31",
+          "timestamp": 1798727400,
+          "open": 469.51,
+          "high": 473.77,
+          "low": 459.07,
+          "close": 466.37,
+          "volume": 15765300
         }
       ]
     },
@@ -9031,11 +9049,11 @@
       "symbol": "MU",
       "currency": "USD",
       "exchangeName": "NMS",
-      "regularMarketPrice": 698.22,
+      "regularMarketPrice": 680.03,
       "previousClose": 84.16,
-      "barsCount": 500,
+      "barsCount": 501,
       "firstDate": "2025-01-02",
-      "lastDate": "2026-12-30",
+      "lastDate": "2026-12-31",
       "bars": [
         {
           "date": "2025-01-02",
@@ -13536,6 +13554,15 @@
           "low": 694.16,
           "close": 698.22,
           "volume": 25215400
+        },
+        {
+          "date": "2026-12-31",
+          "timestamp": 1798727400,
+          "open": 685.67,
+          "high": 698,
+          "low": 672.47,
+          "close": 680.03,
+          "volume": 26664600
         }
       ]
     },
@@ -13543,11 +13570,11 @@
       "symbol": "TSLA",
       "currency": "USD",
       "exchangeName": "NMS",
-      "regularMarketPrice": 387.54,
+      "regularMarketPrice": 389.99,
       "previousClose": 403.84,
-      "barsCount": 500,
+      "barsCount": 501,
       "firstDate": "2025-01-02",
-      "lastDate": "2026-12-30",
+      "lastDate": "2026-12-31",
       "bars": [
         {
           "date": "2025-01-02",
@@ -18048,6 +18075,15 @@
           "low": 382.33,
           "close": 387.54,
           "volume": 19722800
+        },
+        {
+          "date": "2026-12-31",
+          "timestamp": 1798727400,
+          "open": 387.48,
+          "high": 393.19,
+          "low": 383.6,
+          "close": 389.99,
+          "volume": 24193400
         }
       ]
     },
@@ -18055,11 +18091,11 @@
       "symbol": "AAPL",
       "currency": "USD",
       "exchangeName": "NMS",
-      "regularMarketPrice": 339.98,
+      "regularMarketPrice": 337.33,
       "previousClose": 250.42,
-      "barsCount": 500,
+      "barsCount": 501,
       "firstDate": "2025-01-02",
-      "lastDate": "2026-12-30",
+      "lastDate": "2026-12-31",
       "bars": [
         {
           "date": "2025-01-02",
@@ -22560,6 +22596,15 @@
           "low": 338.12,
           "close": 339.98,
           "volume": 27779700
+        },
+        {
+          "date": "2026-12-31",
+          "timestamp": 1798727400,
+          "open": 339.94,
+          "high": 340.23,
+          "low": 335.1,
+          "close": 337.33,
+          "volume": 26279100
         }
       ]
     },
@@ -22567,11 +22612,11 @@
       "symbol": "MSFT",
       "currency": "USD",
       "exchangeName": "NMS",
-      "regularMarketPrice": 462.17,
+      "regularMarketPrice": 457.31,
       "previousClose": 421.5,
-      "barsCount": 500,
+      "barsCount": 501,
       "firstDate": "2025-01-02",
-      "lastDate": "2026-12-30",
+      "lastDate": "2026-12-31",
       "bars": [
         {
           "date": "2025-01-02",
@@ -27072,6 +27117,15 @@
           "low": 457.77,
           "close": 462.17,
           "volume": 15204900
+        },
+        {
+          "date": "2026-12-31",
+          "timestamp": 1798727400,
+          "open": 461.39,
+          "high": 462.6,
+          "low": 452.97,
+          "close": 457.31,
+          "volume": 14573500
         }
       ]
     },
@@ -27079,11 +27133,11 @@
       "symbol": "META",
       "currency": "USD",
       "exchangeName": "NMS",
-      "regularMarketPrice": 705.19,
+      "regularMarketPrice": 703.13,
       "previousClose": 585.51,
-      "barsCount": 500,
+      "barsCount": 501,
       "firstDate": "2025-01-02",
-      "lastDate": "2026-12-30",
+      "lastDate": "2026-12-31",
       "bars": [
         {
           "date": "2025-01-02",
@@ -31584,6 +31638,15 @@
           "low": 699.2,
           "close": 705.19,
           "volume": 11631000
+        },
+        {
+          "date": "2026-12-31",
+          "timestamp": 1798727400,
+          "open": 704.09,
+          "high": 705.05,
+          "low": 693.25,
+          "close": 703.13,
+          "volume": 14051700
         }
       ]
     },
@@ -31591,11 +31654,11 @@
       "symbol": "AMZN",
       "currency": "USD",
       "exchangeName": "NMS",
-      "regularMarketPrice": 271.84,
+      "regularMarketPrice": 270.02,
       "previousClose": 219.39,
-      "barsCount": 500,
+      "barsCount": 501,
       "firstDate": "2025-01-02",
-      "lastDate": "2026-12-30",
+      "lastDate": "2026-12-31",
       "bars": [
         {
           "date": "2025-01-02",
@@ -36096,6 +36159,15 @@
           "low": 269.94,
           "close": 271.84,
           "volume": 25279100
+        },
+        {
+          "date": "2026-12-31",
+          "timestamp": 1798727400,
+          "open": 271.66,
+          "high": 271.97,
+          "low": 267.47,
+          "close": 270.02,
+          "volume": 24761700
         }
       ]
     },
@@ -36103,11 +36175,11 @@
       "symbol": "GOOGL",
       "currency": "USD",
       "exchangeName": "NMS",
-      "regularMarketPrice": 282.05,
+      "regularMarketPrice": 281.25,
       "previousClose": 189.3,
-      "barsCount": 500,
+      "barsCount": 501,
       "firstDate": "2025-01-02",
-      "lastDate": "2026-12-30",
+      "lastDate": "2026-12-31",
       "bars": [
         {
           "date": "2025-01-02",
@@ -40608,6 +40680,15 @@
           "low": 279.84,
           "close": 282.05,
           "volume": 21209600
+        },
+        {
+          "date": "2026-12-31",
+          "timestamp": 1798727400,
+          "open": 280.5,
+          "high": 281.88,
+          "low": 277.95,
+          "close": 281.25,
+          "volume": 20826300
         }
       ]
     },
@@ -40615,11 +40696,11 @@
       "symbol": "QQQ",
       "currency": "USD",
       "exchangeName": "NGM",
-      "regularMarketPrice": 669.63,
+      "regularMarketPrice": 662.52,
       "previousClose": 511.23,
-      "barsCount": 500,
+      "barsCount": 501,
       "firstDate": "2025-01-02",
-      "lastDate": "2026-12-30",
+      "lastDate": "2026-12-31",
       "bars": [
         {
           "date": "2025-01-02",
@@ -45120,6 +45201,15 @@
           "low": 665.42,
           "close": 669.63,
           "volume": 30053700
+        },
+        {
+          "date": "2026-12-31",
+          "timestamp": 1798727400,
+          "open": 668.32,
+          "high": 669.53,
+          "low": 656.97,
+          "close": 662.52,
+          "volume": 34248100
         }
       ]
     },
@@ -45127,11 +45217,11 @@
       "symbol": "SPY",
       "currency": "USD",
       "exchangeName": "PCX",
-      "regularMarketPrice": 729.61,
+      "regularMarketPrice": 723.41,
       "previousClose": 586.08,
-      "barsCount": 500,
+      "barsCount": 501,
       "firstDate": "2025-01-02",
-      "lastDate": "2026-12-30",
+      "lastDate": "2026-12-31",
       "bars": [
         {
           "date": "2025-01-02",
@@ -49632,6 +49722,15 @@
           "low": 726.93,
           "close": 729.61,
           "volume": 50433300
+        },
+        {
+          "date": "2026-12-31",
+          "timestamp": 1798727400,
+          "open": 728.3,
+          "high": 729.18,
+          "low": 718.71,
+          "close": 723.41,
+          "volume": 65456400
         }
       ]
     },
@@ -49639,21 +49738,12 @@
       "symbol": "XAUUSD",
       "currency": "USD",
       "exchangeName": "CMX",
-      "regularMarketPrice": 3588.8999,
+      "regularMarketPrice": 3596.7,
       "previousClose": 2641,
-      "barsCount": 504,
-      "firstDate": "2024-12-31",
+      "barsCount": 503,
+      "firstDate": "2025-01-02",
       "lastDate": "2026-12-31",
       "bars": [
-        {
-          "date": "2024-12-31",
-          "timestamp": 1735621200,
-          "open": 2620,
-          "high": 2642,
-          "low": 2614.3,
-          "close": 2641,
-          "volume": 86292
-        },
         {
           "date": "2025-01-02",
           "timestamp": 1735794000,
@@ -54175,11 +54265,11 @@
         {
           "date": "2026-12-31",
           "timestamp": 1798693200,
-          "open": 3588.8999,
-          "high": 3588.8999,
-          "low": 3588.8999,
-          "close": 3588.8999,
-          "volume": 0
+          "open": 3537.3999,
+          "high": 3606,
+          "low": 3519.3999,
+          "close": 3596.7,
+          "volume": 105471
         }
       ]
     },
@@ -54187,21 +54277,12 @@
       "symbol": "BTC-USD",
       "currency": "USD",
       "exchangeName": "CCC",
-      "regularMarketPrice": 49150.1094,
-      "previousClose": 94419.76,
+      "regularMarketPrice": 47191.8398,
+      "previousClose": 96886.875,
       "barsCount": 730,
-      "firstDate": "2025-01-01",
-      "lastDate": "2027-01-01",
+      "firstDate": "2025-01-02",
+      "lastDate": "2027-01-02",
       "bars": [
-        {
-          "date": "2025-01-01",
-          "timestamp": 1735689600,
-          "open": 93425.1016,
-          "high": 94929.8672,
-          "low": 92788.125,
-          "close": 94419.7578,
-          "volume": 24519888919
-        },
         {
           "date": "2025-01-02",
           "timestamp": 1735776000,
@@ -60755,13 +60836,22 @@
           "volume": 22400200025
         },
         {
-          "date": "2027-01-01",
-          "timestamp": 1798761600,
-          "open": 49322.4375,
-          "high": 49405.0664,
-          "low": 49080.5234,
-          "close": 49150.1094,
-          "volume": 24873578496
+          "date": "2026-12-31",
+          "timestamp": 1798675200,
+          "open": 49938.2031,
+          "high": 51629.1289,
+          "low": 48869.0078,
+          "close": 49323.1875,
+          "volume": 28818763027
+        },
+        {
+          "date": "2027-01-02",
+          "timestamp": 1798848000,
+          "open": 47337.4414,
+          "high": 47337.4414,
+          "low": 46574.4063,
+          "close": 47191.8398,
+          "volume": 17962946560
         }
       ]
     },
@@ -60769,21 +60859,12 @@
       "symbol": "ETH-USD",
       "currency": "USD",
       "exchangeName": "CCC",
-      "regularMarketPrice": 1586.4399,
-      "previousClose": 3353.5042,
+      "regularMarketPrice": 1547.41,
+      "previousClose": 3451.3926,
       "barsCount": 730,
-      "firstDate": "2025-01-01",
-      "lastDate": "2027-01-01",
+      "firstDate": "2025-01-02",
+      "lastDate": "2027-01-02",
       "bars": [
-        {
-          "date": "2025-01-01",
-          "timestamp": 1735689600,
-          "open": 3332.4065,
-          "high": 3366.5315,
-          "low": 3310.2559,
-          "close": 3353.5042,
-          "volume": 14195410493
-        },
         {
           "date": "2025-01-02",
           "timestamp": 1735776000,
@@ -67337,13 +67418,22 @@
           "volume": 7968188377
         },
         {
-          "date": "2027-01-01",
-          "timestamp": 1798761600,
-          "open": 1597.6152,
-          "high": 1601.7073,
-          "low": 1584.8401,
-          "close": 1586.4399,
-          "volume": 8401386496
+          "date": "2026-12-31",
+          "timestamp": 1798675200,
+          "open": 1594.5569,
+          "high": 1655.9713,
+          "low": 1576.1034,
+          "close": 1597.6094,
+          "volume": 10060838533
+        },
+        {
+          "date": "2027-01-02",
+          "timestamp": 1798848000,
+          "open": 1548.7233,
+          "high": 1550.0525,
+          "low": 1528.4559,
+          "close": 1547.41,
+          "volume": 6736435712
         }
       ]
     },
@@ -67351,11 +67441,11 @@
       "symbol": "PLTR",
       "currency": "USD",
       "exchangeName": "NMS",
-      "regularMarketPrice": 212.92,
+      "regularMarketPrice": 210.54,
       "previousClose": 75.63,
-      "barsCount": 500,
+      "barsCount": 501,
       "firstDate": "2025-01-02",
-      "lastDate": "2026-12-30",
+      "lastDate": "2026-12-31",
       "bars": [
         {
           "date": "2025-01-02",
@@ -71856,6 +71946,15 @@
           "low": 208.2,
           "close": 212.92,
           "volume": 21654500
+        },
+        {
+          "date": "2026-12-31",
+          "timestamp": 1798727400,
+          "open": 214.31,
+          "high": 215.2,
+          "low": 207.15,
+          "close": 210.54,
+          "volume": 15103500
         }
       ]
     },
@@ -71863,11 +71962,11 @@
       "symbol": "TSM",
       "currency": "USD",
       "exchangeName": "NYQ",
-      "regularMarketPrice": 341.38,
+      "regularMarketPrice": 339.09,
       "previousClose": 197.49,
-      "barsCount": 500,
+      "barsCount": 501,
       "firstDate": "2025-01-02",
-      "lastDate": "2026-12-30",
+      "lastDate": "2026-12-31",
       "bars": [
         {
           "date": "2025-01-02",
@@ -76368,6 +76467,15 @@
           "low": 339.94,
           "close": 341.38,
           "volume": 7239100
+        },
+        {
+          "date": "2026-12-31",
+          "timestamp": 1798727400,
+          "open": 341.83,
+          "high": 343.03,
+          "low": 336.67,
+          "close": 339.09,
+          "volume": 7402500
         }
       ]
     },
@@ -76375,11 +76483,11 @@
       "symbol": "AVGO",
       "currency": "USD",
       "exchangeName": "NMS",
-      "regularMarketPrice": 393.69,
+      "regularMarketPrice": 386.85,
       "previousClose": 231.84,
-      "barsCount": 500,
+      "barsCount": 501,
       "firstDate": "2025-01-02",
-      "lastDate": "2026-12-30",
+      "lastDate": "2026-12-31",
       "bars": [
         {
           "date": "2025-01-02",
@@ -80880,6 +80988,15 @@
           "low": 390.61,
           "close": 393.69,
           "volume": 16416800
+        },
+        {
+          "date": "2026-12-31",
+          "timestamp": 1798727400,
+          "open": 390.65,
+          "high": 391.85,
+          "low": 385.25,
+          "close": 386.85,
+          "volume": 14154300
         }
       ]
     },
@@ -80887,11 +81004,11 @@
       "symbol": "CRWD",
       "currency": "USD",
       "exchangeName": "NMS",
-      "regularMarketPrice": 272.1,
+      "regularMarketPrice": 269.57,
       "previousClose": 85.54,
-      "barsCount": 500,
+      "barsCount": 501,
       "firstDate": "2025-01-02",
-      "lastDate": "2026-12-30",
+      "lastDate": "2026-12-31",
       "bars": [
         {
           "date": "2025-01-02",
@@ -85392,6 +85509,15 @@
           "low": 269.85,
           "close": 272.1,
           "volume": 10862500
+        },
+        {
+          "date": "2026-12-31",
+          "timestamp": 1798727400,
+          "open": 274.125,
+          "high": 278.1,
+          "low": 265.29,
+          "close": 269.57,
+          "volume": 8280300
         }
       ]
     },
@@ -85399,11 +85525,11 @@
       "symbol": "ARM",
       "currency": "USD",
       "exchangeName": "NMS",
-      "regularMarketPrice": 175.4,
+      "regularMarketPrice": 171.56,
       "previousClose": 123.36,
-      "barsCount": 500,
+      "barsCount": 501,
       "firstDate": "2025-01-02",
-      "lastDate": "2026-12-30",
+      "lastDate": "2026-12-31",
       "bars": [
         {
           "date": "2025-01-02",
@@ -89904,6 +90030,15 @@
           "low": 173.27,
           "close": 175.4,
           "volume": 3397600
+        },
+        {
+          "date": "2026-12-31",
+          "timestamp": 1798727400,
+          "open": 173.56,
+          "high": 174.82,
+          "low": 169.65,
+          "close": 171.56,
+          "volume": 2723600
         }
       ]
     },
@@ -89911,11 +90046,11 @@
       "symbol": "VST",
       "currency": "USD",
       "exchangeName": "NYQ",
-      "regularMarketPrice": 142.48,
+      "regularMarketPrice": 138.68,
       "previousClose": 137.87,
-      "barsCount": 500,
+      "barsCount": 501,
       "firstDate": "2025-01-02",
-      "lastDate": "2026-12-30",
+      "lastDate": "2026-12-31",
       "bars": [
         {
           "date": "2025-01-02",
@@ -94416,6 +94551,15 @@
           "low": 141.36,
           "close": 142.48,
           "volume": 3025800
+        },
+        {
+          "date": "2026-12-31",
+          "timestamp": 1798727400,
+          "open": 141.85,
+          "high": 142.56,
+          "low": 138.195,
+          "close": 138.68,
+          "volume": 3191000
         }
       ]
     },
@@ -94423,11 +94567,11 @@
       "symbol": "APP",
       "currency": "USD",
       "exchangeName": "NMS",
-      "regularMarketPrice": 495.14,
+      "regularMarketPrice": 493.24,
       "previousClose": 323.83,
-      "barsCount": 500,
+      "barsCount": 501,
       "firstDate": "2025-01-02",
-      "lastDate": "2026-12-30",
+      "lastDate": "2026-12-31",
       "bars": [
         {
           "date": "2025-01-02",
@@ -98928,6 +99072,15 @@
           "low": 491.56,
           "close": 495.14,
           "volume": 2597700
+        },
+        {
+          "date": "2026-12-31",
+          "timestamp": 1798727400,
+          "open": 489.83,
+          "high": 495.567,
+          "low": 481.492,
+          "close": 493.24,
+          "volume": 2894500
         }
       ]
     },
@@ -98935,11 +99088,11 @@
       "symbol": "NFLX",
       "currency": "USD",
       "exchangeName": "NMS",
-      "regularMarketPrice": 62.28,
+      "regularMarketPrice": 62.34,
       "previousClose": 89.132,
-      "barsCount": 500,
+      "barsCount": 501,
       "firstDate": "2025-01-02",
-      "lastDate": "2026-12-30",
+      "lastDate": "2026-12-31",
       "bars": [
         {
           "date": "2025-01-02",
@@ -103440,6 +103593,15 @@
           "low": 62.2,
           "close": 62.28,
           "volume": 27428100
+        },
+        {
+          "date": "2026-12-31",
+          "timestamp": 1798727400,
+          "open": 62.08,
+          "high": 62.41,
+          "low": 61.47,
+          "close": 62.34,
+          "volume": 27181900
         }
       ]
     },
@@ -103447,11 +103609,11 @@
       "symbol": "NET",
       "currency": "USD",
       "exchangeName": "NYQ",
-      "regularMarketPrice": 417.01,
+      "regularMarketPrice": 410.41,
       "previousClose": 107.68,
-      "barsCount": 500,
+      "barsCount": 501,
       "firstDate": "2025-01-02",
-      "lastDate": "2026-12-30",
+      "lastDate": "2026-12-31",
       "bars": [
         {
           "date": "2025-01-02",
@@ -107952,6 +108114,15 @@
           "low": 406.295,
           "close": 417.01,
           "volume": 4400000
+        },
+        {
+          "date": "2026-12-31",
+          "timestamp": 1798727400,
+          "open": 419.125,
+          "high": 422.43,
+          "low": 404.54,
+          "close": 410.41,
+          "volume": 2423300
         }
       ]
     },
@@ -107959,11 +108130,11 @@
       "symbol": "COIN",
       "currency": "USD",
       "exchangeName": "NMS",
-      "regularMarketPrice": 93.3,
+      "regularMarketPrice": 94.46,
       "previousClose": 248.3,
-      "barsCount": 500,
+      "barsCount": 501,
       "firstDate": "2025-01-02",
-      "lastDate": "2026-12-30",
+      "lastDate": "2026-12-31",
       "bars": [
         {
           "date": "2025-01-02",
@@ -112464,6 +112635,15 @@
           "low": 92.49,
           "close": 93.3,
           "volume": 6855900
+        },
+        {
+          "date": "2026-12-31",
+          "timestamp": 1798727400,
+          "open": 96.68,
+          "high": 98.71,
+          "low": 93.32,
+          "close": 94.46,
+          "volume": 7548800
         }
       ]
     },
@@ -112471,11 +112651,11 @@
       "symbol": "VOO",
       "currency": "USD",
       "exchangeName": "PCX",
-      "regularMarketPrice": 670.86,
+      "regularMarketPrice": 665.01,
       "previousClose": 538.81,
-      "barsCount": 500,
+      "barsCount": 501,
       "firstDate": "2025-01-02",
-      "lastDate": "2026-12-30",
+      "lastDate": "2026-12-31",
       "bars": [
         {
           "date": "2025-01-02",
@@ -116976,6 +117156,15 @@
           "low": 668.38,
           "close": 670.86,
           "volume": 5447300
+        },
+        {
+          "date": "2026-12-31",
+          "timestamp": 1798727400,
+          "open": 669.63,
+          "high": 670.42,
+          "low": 660.85,
+          "close": 665.01,
+          "volume": 8046000
         }
       ]
     },
@@ -116983,11 +117172,11 @@
       "symbol": "GOOG",
       "currency": "USD",
       "exchangeName": "NMS",
-      "regularMarketPrice": 278.39,
+      "regularMarketPrice": 277.68,
       "previousClose": 190.44,
-      "barsCount": 500,
+      "barsCount": 501,
       "firstDate": "2025-01-02",
-      "lastDate": "2026-12-30",
+      "lastDate": "2026-12-31",
       "bars": [
         {
           "date": "2025-01-02",
@@ -121488,6 +121677,15 @@
           "low": 276.23,
           "close": 278.39,
           "volume": 14411300
+        },
+        {
+          "date": "2026-12-31",
+          "timestamp": 1798727400,
+          "open": 277,
+          "high": 278.3,
+          "low": 274.64,
+          "close": 277.68,
+          "volume": 15005300
         }
       ]
     },
@@ -121495,11 +121693,11 @@
       "symbol": "TSLL",
       "currency": "USD",
       "exchangeName": "NGM",
-      "regularMarketPrice": 9.53,
+      "regularMarketPrice": 9.64,
       "previousClose": 27.53,
-      "barsCount": 500,
+      "barsCount": 501,
       "firstDate": "2025-01-02",
-      "lastDate": "2026-12-30",
+      "lastDate": "2026-12-31",
       "bars": [
         {
           "date": "2025-01-02",
@@ -126000,6 +126198,15 @@
           "low": 9.29,
           "close": 9.53,
           "volume": 22811300
+        },
+        {
+          "date": "2026-12-31",
+          "timestamp": 1798727400,
+          "open": 9.53,
+          "high": 9.82,
+          "low": 9.34,
+          "close": 9.64,
+          "volume": 35438100
         }
       ]
     },
@@ -126007,11 +126214,11 @@
       "symbol": "DRAM",
       "currency": "USD",
       "exchangeName": "BTS",
-      "regularMarketPrice": 37.69,
+      "regularMarketPrice": 37.32,
       "previousClose": 27,
-      "barsCount": 188,
+      "barsCount": 189,
       "firstDate": "2026-04-02",
-      "lastDate": "2026-12-30",
+      "lastDate": "2026-12-31",
       "bars": [
         {
           "date": "2026-04-02",
@@ -127704,6 +127911,15 @@
           "low": 37.48,
           "close": 37.69,
           "volume": 27250700
+        },
+        {
+          "date": "2026-12-31",
+          "timestamp": 1798727400,
+          "open": 37.62,
+          "high": 38.01,
+          "low": 37,
+          "close": 37.32,
+          "volume": 23194100
         }
       ]
     }
